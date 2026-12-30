@@ -11,13 +11,27 @@ let examMode = null;
 
 function loadState() {
   try {
-    return JSON.parse(localStorage.getItem(STORE_KEY)) || defaultState();
+    const saved = JSON.parse(localStorage.getItem(STORE_KEY)) || defaultState();
+    if (saved.lang !== "ar") saved.lang = "en";
+    return saved;
   } catch {
     return defaultState();
   }
 }
+function arOn() {
+  return state.lang === "ar";
+}
+function arNote() {
+  return arOn() ? `<p class="ar-note">الأسئلة والمصطلحات زي الامتحان بالإنجليزي. الشرح بالمصري تحت عشان تفهم.</p>` : "";
+}
+function arBlock(html) {
+  return arOn() && html ? `<section class="ar-explain">${html}</section>` : "";
+}
+function arMini(text) {
+  return arOn() && text ? `<div class="ar-mini">${text}</div>` : "";
+}
 function defaultState() {
-  return { xp: 0, streak: 0, lastDay: "", done: {}, theme: "dark", badges: [] };
+  return { xp: 0, streak: 0, lastDay: "", done: {}, theme: "dark", badges: [], lang: "en" };
 }
 function save() {
   localStorage.setItem(STORE_KEY, JSON.stringify(state));
@@ -69,6 +83,12 @@ function progressPct() {
 function paintStats() {
   document.getElementById("xpPill").textContent = `XP ${state.xp} · Lv ${1 + Math.floor(state.xp / 80)}`;
   document.getElementById("streakPill").textContent = `Streak ${state.streak}`;
+  const langBtn = document.getElementById("langBtn");
+  if (langBtn) {
+    langBtn.textContent = arOn() ? "EN" : "عربي";
+    langBtn.classList.toggle("on", arOn());
+    langBtn.title = arOn() ? "Hide Egyptian Arabic explanations" : "Show Egyptian Arabic explanations";
+  }
 }
 function setTheme() {
   document.documentElement.setAttribute("data-theme", state.theme);
@@ -135,7 +155,9 @@ function renderLearn() {
   const lesson = u.lessons[0];
   return `
     <article class="lesson">
+      ${arNote()}
       ${lesson.html}
+      ${arBlock(window.LESSON_AR[u.id])}
       <div class="row" style="margin-top:22px">
         <button class="btn primary" onclick="markDone('${u.id}')">${state.done[u.id] ? "Completed" : "Mark complete +20 XP"}</button>
         <button class="btn ghost" onclick="startCards('${u.id}')">Flashcards</button>
@@ -168,7 +190,7 @@ function renderCards() {
         <div class="flash ${cardFlipped ? "flipped" : ""}" onclick="flipCard()">
           <div class="flash-inner">
             <div class="face front">${card[0]}</div>
-            <div class="face back">${card[1]}</div>
+            <div class="face back">${card[1]}${arMini((window.CARD_AR[u.id] || [])[cardIndex])}</div>
           </div>
         </div>
       </div>
@@ -199,8 +221,8 @@ function moveCard(step) {
 }
 
 function allQuizItems(unitId) {
-  if (unitId === "mix") return UNITS.flatMap((u) => u.quiz.map((q) => ({ ...q, unit: u.title })));
-  return unitById(unitId).quiz.map((q) => ({ ...q, unit: unitById(unitId).title }));
+  if (unitId === "mix") return UNITS.flatMap((u) => u.quiz.map((q, qi) => ({ ...q, unit: u.title, unitId: u.id, qi })));
+  return unitById(unitId).quiz.map((q, qi) => ({ ...q, unit: unitById(unitId).title, unitId, qi }));
 }
 function startQuiz(unitId = "mix") {
   const items = shuffle(allQuizItems(unitId)).slice(0, unitId === "mix" ? 10 : 99);
@@ -238,7 +260,7 @@ function renderQuiz() {
         }
         return `<button class="${cls}" onclick="answerQuiz(${idx})">${c}</button>`;
       }).join("")}
-      ${quizState.locked ? `<p class="why">${q.why}</p><button class="btn primary" onclick="nextQuiz()">Next</button>` : ""}
+      ${quizState.locked ? `<p class="why">${q.why}</p>${arMini((window.QUIZ_AR[q.unitId] || [])[q.qi])}<button class="btn primary" onclick="nextQuiz()">Next</button>` : ""}
     </div>`;
 }
 function answerQuiz(idx) {
@@ -357,32 +379,35 @@ function renderExamPaper() {
     const m = window.MIDTERM;
     return `
       <div class="lesson">
+        ${arNote()}
         <div class="kicker">${m.title}</div>
         <h2>Midterm practice</h2>
         <p class="muted">${m.note}</p>
         <h3>Q1 Choose the correct answer</h3>
-        ${m.mcq.map((q,i) => examMcq("m"+i, q)).join("")}
+        ${m.mcq.map((q,i) => examMcq("m"+i, q, i)).join("")}
         <h3>Q2 True / False</h3>
         ${m.tf.map((q,i) => examTf("t"+i, q.q)).join("")}
         <h3>Q3 Essays</h3>
-        ${m.essays.map((e) => `<div class="callout"><b>${e.q}</b><p>${examMode.submitted ? e.a : "Write your answer on paper, then submit to compare with the model."}</p></div>`).join("")}
+        ${m.essays.map((e,i) => `<div class="callout"><b>${e.q}</b><p>${examMode.submitted ? e.a : "Write your answer on paper, then submit to compare with the model."}</p>${examMode.submitted ? arMini(window.EXAM_WHY_AR.midEssay[i]) : ""}</div>`).join("")}
         ${examFooter()}
       </div>`;
   }
   const f = window.FINAL;
   return `
-    <div class="lesson">
+      <div class="lesson">
+      ${arNote()}
       <div class="kicker">${f.title}</div>
       <h2>Final practice</h2>
       <p class="muted">${f.note}</p>
       <h3>True / False · 30 marks</h3>
       ${f.tf.map((q,i) => examTf("f"+i, q[0])).join("")}
       <h3>Choose the correct answer · 30 marks</h3>
-      ${f.mcq.map((q,i) => examMcq("c"+i, q)).join("")}
+      ${f.mcq.map((q,i) => examMcq("c"+i, q, i)).join("")}
       ${examFooter()}
     </div>`;
 }
-function examMcq(id, q) {
+function examMcq(id, q, i) {
+  const ar = examMode.kind === "mid" ? window.EXAM_WHY_AR.midMcq[i] : window.EXAM_WHY_AR.finalMcq[i];
   return `<div class="quiz-card" style="margin:12px 0"><b>${q.q}</b>${q.choices.map((c, idx) => {
     let cls = "choice";
     if (examMode.submitted) {
@@ -390,7 +415,7 @@ function examMcq(id, q) {
       else if (examMode.answers[id] === idx) cls += " wrong";
     } else if (examMode.answers[id] === idx) cls += " correct";
     return `<button class="${cls}" onclick="pickExam('${id}', ${idx})">${c}</button>`;
-  }).join("")}${examMode.submitted ? `<p class="why">${q.why}</p>` : ""}</div>`;
+  }).join("")}${examMode.submitted ? `<p class="why">${q.why}</p>${arMini(ar)}` : ""}</div>`;
 }
 function examTf(id, q) {
   const picked = examMode.answers[id];
@@ -408,7 +433,7 @@ function examTf(id, q) {
   return `<div class="quiz-card" style="margin:12px 0"><b>${q}</b>
     <button class="${cls(true)}" onclick="pickExam('${id}', true)">True</button>
     <button class="${cls(false)}" onclick="pickExam('${id}', false)">False</button>
-    ${examMode.submitted ? `<p class="why">${tfWhy(id)}</p>` : ""}
+    ${examMode.submitted ? `<p class="why">${tfWhy(id)}</p>${arMini(examMode.kind === "mid" ? window.EXAM_WHY_AR.midTf[Number(id.slice(1))] : window.EXAM_WHY_AR.finalTf[Number(id.slice(1))])}` : ""}
   </div>`;
 }
 function tfWhy(id) {
@@ -452,7 +477,8 @@ function renderGlossary() {
     <div class="lesson">
       <div class="kicker">Quick recall</div>
       <h2>Glossary</h2>
-      <table>${window.GLOSSARY.map((g) => `<tr><th>${g[0]}</th><td>${g[1]}</td></tr>`).join("")}</table>
+      ${arNote()}
+      <table>${window.GLOSSARY.map((g) => `<tr><th>${g[0]}</th><td>${g[1]}${arMini(window.GLOSSARY_AR[g[0]])}</td></tr>`).join("")}</table>
     </div>`;
 }
 
@@ -512,6 +538,11 @@ document.getElementById("themeBtn").onclick = () => {
   state.theme = state.theme === "dark" ? "light" : "dark";
   setTheme();
   save();
+};
+document.getElementById("langBtn").onclick = () => {
+  state.lang = arOn() ? "en" : "ar";
+  save();
+  render();
 };
 document.getElementById("menuToggle").onclick = () => document.getElementById("sidebar").classList.toggle("open");
 document.getElementById("searchInput").addEventListener("input", () => {
