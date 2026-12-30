@@ -1,13 +1,14 @@
-CSC1101 Study Hub
-=================
+CSC1101 Study Hub (Exam-Aligned Edition)
+========================================
 
 Open "Open Study Hub.bat" or double-click index.html.
 
 What is inside
-- Learn: every lecture chapter in this course
-- Flashcards and quizzes for each lecture
-- Playground: number converter, bit lab, and machine cycle
-- Exams: Fall 2026 midterm model + Final 2023/2024 Model 2
-- Search, XP, streak, and progress saved in this browser
-
-Tip: use the left menu or the search box. Mark a lesson complete to track progress.
+- Chapters (1-7, 9, 11): aligned to the actual curriculum, student summaries, question banks, and past exams
+- Traps & Cycles: 16 high-frequency exam traps + all 5 ordered life cycles
+- Comparisons: 32 side-by-side comparison tables filterable by chapter
+- Essay Bank: 27 model essay answers with keyword checklists
+- Assignments & Project (High Weight): 179 Official QB MCQ/T/F/Modified T/F (3x quiz weight) + 44 Fill-in-the-Blank completions + 20+5 mark Python Project Plan (rubric & 40 ideas)
+- Question Bank: 409 verified MCQ/T/F questions across all 9 chapters
+- Past Exams: Final Fall 2025 (12/1/2026), Final 2023/2024 Model 2, Midterm Fall 2026, Final Mock Exam
+- Flashcards, Glossary (63 terms), Playground, Search, and Egyptian Arabic toggle

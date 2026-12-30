@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>CSC1101 Study Hub · Introduction to Computer Science</title>
+  <title>CSC1101 Study Hub · Exam-Aligned Course Guide</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=8" />
 </head>
 <body>
   <div class="app">
@@ -16,18 +16,22 @@
         <div class="logo">CS</div>
         <div>
           <h1>CSC1101 Hub</h1>
-          <p>Every lecture and exam</p>
+          <p>Exams, summaries &amp; question banks</p>
         </div>
       </div>
       <div class="nav-group">Study</div>
       <button class="nav-btn active" data-view="home">Home</button>
-      <button class="nav-btn" data-view="learn">Learn</button>
+      <button class="nav-btn" data-view="assign">Assignments &amp; Project</button>
+      <button class="nav-btn" data-view="learn">Chapters</button>
+      <button class="nav-btn" data-view="traps">Traps &amp; Cycles</button>
+      <button class="nav-btn" data-view="compare">Comparisons</button>
+      <button class="nav-btn" data-view="essays">Essay Bank</button>
       <button class="nav-btn" data-view="cards">Flashcards</button>
-      <button class="nav-btn" data-view="quiz">Quiz arena</button>
+      <button class="nav-btn" data-view="quiz">Question Bank</button>
+      <button class="nav-btn" data-view="exams">Past Exams</button>
       <button class="nav-btn" data-view="play">Playground</button>
-      <button class="nav-btn" data-view="exams">Exams</button>
       <button class="nav-btn" data-view="glossary">Glossary</button>
-      <div class="nav-group">Lectures</div>
+      <div class="nav-group">Curriculum (Ch 1–7, 9, 11)</div>
       <div id="lectureNav"></div>
     </aside>
     <div class="main">
@@ -35,7 +39,7 @@
         <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
         <label class="search">
           <span>⌕</span>
-          <input id="searchInput" type="search" placeholder="Search any lecture term or exam idea..." />
+          <input id="searchInput" type="search" placeholder="Search chapters, traps, comparisons, essays, or glossary..." />
         </label>
         <div class="stat-pill" id="xpPill">XP 0</div>
         <div class="stat-pill" id="streakPill">Streak 0</div>
@@ -46,9 +50,10 @@
     </div>
   </div>
   <div class="toast" id="toast"></div>
-  <script src="data-lectures.js?v=6"></script>
-  <script src="data-practice.js?v=6"></script>
-  <script src="data-ar.js?v=6"></script>
-  <script src="app.js?v=6"></script>
+  <script src="data-lectures.js?v=8"></script>
+  <script src="data-bank.js?v=8"></script>
+  <script src="data-practice.js?v=8"></script>
+  <script src="data-ar.js?v=8"></script>
+  <script src="app.js?v=8"></script>
 </body>
 </html>

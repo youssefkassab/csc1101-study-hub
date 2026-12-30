@@ -1,533 +1,549 @@
 window.LESSON_AR = {
 ch1: `
   <p class="kicker">شرح بالمصري · Chapter 1</p>
-  <h2>مقدمة الكمبيوتر</h2>
-  <p>Computer literacy يعني إنك فاهم الكمبيوتر وبتستخدمه صح. في الكورس ده أول مهارة: تسمي الأجزاء، وتقول كل جزء بيعمل إيه.</p>
-  <div class="remember"><b>احفظ التعريف زي الامتحان.</b> A computer is an electronic device, operating under the control of instructions stored in its own memory... يعني جهاز إلكتروني بيمشي بأوامر متخزنة في الـ memory بتاعته، بياخد data، يعالجها، يطلع results، ويخزنها بعدين.</div>
-  <h3>Data و Information</h3>
+  <h2>مقدمة في الحاسب الآلي</h2>
+  <p><b>Computer literacy</b> يعني إنك فاهم الكمبيوتر وبتستخدمه صح. <b>الكمبيوتر</b> جهاز إلكتروني شغال بأوامر متخزنة في ذاكرته، بياخد data، يعالجها، يطلع information، ويخزنها للمستقبل.</p>
+  <h3>البيانات والمعلومات ودورة معالجة المعلومات</h3>
   <ul>
-    <li><b>Data</b> حاجات خام لسه متتعالجتش: كلام، أرقام، صور، صوت، فيديو.</li>
-    <li><b>Information</b> data اتعلجت وبقت منظمة ومفيدة.</li>
-    <li>الكمبيوتر بيحول data لـ information. العكس غلط في الـ true/false.</li>
+    <li><b>Data:</b> حاجات خام متعالجتش (كلام، أرقام، صور، صوت، فيديو). <b>Information:</b> بيانات اتعالجت وبقت منظمة ومفيدة.</li>
+    <li><b>Information Processing Cycle:</b> Input ← Process ← Output ← Storage (ومعاهم Communications دلوقتي).</li>
+    <li><b>5 مكونات للكمبيوتر:</b> Input device (كيبورد/ماوس/مايك/سكانر)، Output device (شاشة/طابعة/سماعات)، System unit (الصندوق)، Storage device (هارد/SSD/فلاشة)، Communications device (مودم/Wi-Fi).</li>
   </ul>
-  <h3>Information processing cycle</h3>
-  <p>Input → Process → Output → Storage. والـ communications بقت جزء أساسي لأن الأجهزة بقت مربوطة ببعض.</p>
-  <div class="fun"><b>مثال سريع.</b> بتكتب 1+2 على الكيبورد (input). الـ CPU بيجمع (process). الشاشة بتطلع 3 (output). النتيجة تتحفظ (storage). لو بعتها إيميل، دي communications.</div>
-  <h3>الخمس مكونات</h3>
+  <div class="trap"><b>فخ امتحان (ميدترم).</b> الـ RAM ذاكرة (memory) مش storage device، والماوس input مش storage، والشاشة output مش input.</div>
+  <h3>Hardware و Software و Green Computing</h3>
   <ul>
-    <li><b>Input device:</b> بتدخل منه data وأوامر، زي الكيبورد والماوس والماسح والمايك.</li>
-    <li><b>Output device:</b> بيطلع المعلومات للناس، زي الشاشة والطابعة والسماعات.</li>
-    <li><b>System unit:</b> الصندوق اللي جواه الأجزاء الإلكترونية اللي بتعالج الداتا.</li>
-    <li><b>Storage device:</b> بيحفظ الداتا للمستقبل، زي الهارد والـ SSD والفلاشة.</li>
-    <li><b>Communications device:</b> بيبعت ويستقبل مع أجهزة تانية.</li>
+    <li><b>Hardware:</b> الأجزاء المادية (كهربائية/إلكترونية/ميكانيكية). <b>Software / Program:</b> أوامر بتقول للجهاز يعمل إيه وإزاي.</li>
+    <li><b>System software:</b> Operating System + Utility Programs. <b>Application software:</b> برامج شغل المستخدم (Word, Excel).</li>
+    <li><b>Green computing:</b> تقليل استهلاك الكهربا والمخلفات البيئية (إعادة تدوير، إطالة عمر الجهاز، التخلص السليم/التبرع).</li>
   </ul>
-  <div class="trap"><b>فخ امتحان.</b> الـ memory بتخزن أوامر مستنية التنفيذ. الـ storage بيحفظ للمستقبل. الـ RAM memory مش storage. الماوس input مش storage.</div>
-  <h3>Hardware و Software</h3>
+  <h3>أنواع الكمبيوتر والمستخدمين والمجتمع</h3>
   <ul>
-    <li><b>Hardware</b> الأجزاء الكهربائية والإلكترونية والميكانيكية.</li>
-    <li><b>Software / program</b> سلسلة أوامر بتقول للكمبيوتر يعمل إيه وإزاي.</li>
-    <li><b>System software</b> بيشغل الجهاز: operating system + utility programs.</li>
-    <li><b>Application software</b> بيساعد المستخدم يعمل شغل: Word وExcel والمتصفح.</li>
-    <li><b>User</b> أي حد بيتعامل مع الكمبيوتر أو بيستخدم معلوماته. <b>Programmer</b> بيكتب الأوامر.</li>
-    <li><b>Installing</b> تجهيز البرنامج عشان يشتغل مع الجهاز والطابعة.</li>
-    <li>أول ما تفتح الجهاز، الـ OS بيتحمّل من الهارد للـ memory ويفضل فيها طول ما الجهاز شغال.</li>
+    <li><b>Personal computer</b> (desktop)، <b>Mobile computer</b> (laptop, Tablet PC)، <b>Mobile device</b> (smartphone, PDA, e-book reader).</li>
+    <li><b>Server:</b> بيتحكم في موارد الشبكة وبيوفر تخزين مركزي. <b>Mainframe:</b> يخدم مئات أو آلاف المستخدمين مع بعض. <b>Supercomputer:</b> الأسرع والأغلى (أكتر من كوادريليون عملية/ثانية). <b>Embedded computer:</b> لغرض محدد جوه منتج أكبر (زي العربية: airbags, adaptive cruise control, telematics).</li>
+    <li><b>المستخدمين:</b> Home، SOHO (أقل من 50 موظف أو عمل حر)، Mobile، Power (workstation لمهندسين/علماء)، Enterprise. <b>Telecommuting</b> = الشغل من بره مقر الشركة بالكمبيوتر.</li>
+    <li><b>في التعليم (امتحان 2025):</b> الطلاب بيستخدموا البرامج عشان تساعدهم في التعلم وحل الـ assignments. <b>CAM</b> = التصنيع بالكمبيوتر. <b>Telemedicine</b> = مؤتمرات طبية عن بُعد.</li>
   </ul>
-  <h3>User interface</h3>
-  <p>بتتعامل مع البرنامج من خلال الـ user interface. الـ GUI فيه قوائم وصور. الـ icon صورة صغيرة بتمثل برنامج أو أمر. الـ command أمر بيخلي البرنامج يعمل حاجة. الـ file مجموعة متخزنة ليها اسم.</p>
-  <h3>مميزات وعيوب</h3>
-  <p>المميزات: speed, reliability, consistency, storage, communications. العيوب: privacy, public safety, labor force, health risks, environment.</p>
-  <p><b>Green computing</b> تقليل الكهربا والمخلفات: إعادة تدوير، عمر أطول للجهاز، والتخلص السليم.</p>
-  <h3>الشبكات والإنترنت</h3>
-  <ul>
-    <li><b>Network</b> أجهزة متوصلة ببعض. لما الجهاز يتوصل يبقى <b>online</b>.</li>
-    <li><b>Internet</b> شبكة الشبكات في العالم. <b>Web</b> مليارات الصفحات.</li>
-    <li><b>Blog</b> مقالات يوميات مرتبة من الأحدث. <b>Podcast</b> صوت متسجل يتتحميل.</li>
-    <li><b>Web 2.0</b> مواقع المستخدم يشارك فيها ويعدل المحتوى.</li>
-  </ul>
-  <h3>أنواع الكمبيوتر</h3>
-  <ul>
-    <li><b>Personal computer</b> يعمل input/process/output/storage لوحده. Desktop على المكتب.</li>
-    <li><b>Mobile computer</b> تشيله: laptop وTablet PC. <b>Mobile device</b> في الإيد: smartphone وPDA وe-book reader.</li>
-    <li><b>Server</b> يتحكم في موارد الشبكة ويوفر تخزين مركزي.</li>
-    <li><b>Mainframe</b> كبير ويخدم مئات أو آلاف المستخدمين مرة واحدة.</li>
-    <li><b>Supercomputer</b> الأسرع والأغلى، للحسابات التقيلة.</li>
-    <li><b>Embedded computer</b> كمبيوتر لغرض واحد جوه منتج أكبر زي العربية.</li>
-  </ul>
-  <h3>أنواع المستخدمين</h3>
-  <p>Home user، SOHO (أقل من 50 موظف أو شغل حر)، Mobile user، Power user (workstation)، Enterprise user. <b>Telecommuting</b> الشغل من برة الشركة عن طريق الكمبيوتر.</p>
-  <div class="remember"><b>خلاصة Chapter 1.</b> الكمبيوتر جهاز إلكتروني بأوامر متخزنة. خمس أجزاء. Data بتتحول لـ information. Software بيقول للـ hardware يعمل إيه.</div>
 `,
 ch2: `
   <p class="kicker">شرح بالمصري · Chapter 2</p>
-  <h2>الإنترنت والويب</h2>
-  <p>الـ Internet شبكة عالمية من الشبكات، ومحدش لوحده مالكها. الـ Web خدمة جوه الإنترنت: صفحات إلكترونية اسمها Web pages.</p>
-  <h3>تاريخ ممكن يجي في الامتحان</h3>
-  <p>1969 اشتغلت ARPANET عشان العلماء يشاركوا معلومات، والشبكة تفضل شغالة حتى لو جزء منها اتدمر. 1986 بقت معروفة باسم Internet.</p>
-  <h3>الاتصال</h3>
-  <p>Broadband إنترنت سريع. Dial-up مش سريع. طرق التوصيل: Cable, DSL, FTTP, Wi-Fi, cellular, satellite.</p>
-  <p><b>ISP</b> شركة بتديك إنترنت. Regional لمنطقة، National لمدن كتير. <b>WISP</b> إنترنت لاسلكي.</p>
-  <div class="callout"><b>طريق الكابل.</b> بتطلب صفحة → المودم يبعت الإشارة → شبكة الحي → ISP → الإنترنت → السيرفر → الصفحة ترجع لجهازك.</div>
-  <h3>العناوين</h3>
+  <h2>الإنترنت والشبكة العنكبوتية (WWW)</h2>
+  <p><b>Internet</b> هي شبكة الشبكات العالمية (محدش لوحده بيملكها). <b>Web (WWW)</b> هي خدمة جوه الإنترنت فيها مليارات الصفحات الإلكترونية.</p>
   <ul>
-    <li><b>IP address</b> رقم مميز لكل جهاز. أربع مجموعات أرقام بينهم نقط مش فواصل.</li>
-    <li><b>Domain name</b> النسخة الكلامية من الـ IP. آخر جزء هو TLD زي .com.</li>
-    <li><b>URL</b> عنوان الصفحة. <b>HTTP</b> قواعد نقل الصفحات.</li>
+    <li><b>ARPANET (سبتمبر 1969):</b> بداية الإنترنت بهدفين: العلماء يشاركوا المعلومات، والشبكة تفضل شغالة حتى لو جزء منها اتدمر.</li>
+    <li><b>Broadband:</b> إنترنت سريع (Cable, DSL, FTTP, Wi-Fi, Cellular, Satellite). الـ <b>Dial-up</b> مش سريع ومش broadband.</li>
+    <li><b>ISP</b> (محلي أو قومي)، <b>OSP</b> (فيه مزايا للأعضاء بس)، <b>WISP</b> (إنترنت لاسلكي).</li>
   </ul>
-  <h3>مصطلحات الويب</h3>
-  <p>Web page صفحة واحدة. Web site مجموعة صفحات. Web server الجهاز اللي بيبعت الصفحات. Browser زي Chrome. Home page أول صفحة. Link وصلة لصفحة تانية. Downloading استقبال، Uploading إرسال.</p>
-  <div class="trap"><b>سؤال الميدترم.</b> Web server مش Web site مش Web application. السيرفر بيبعت الصفحات. السايت هو الصفحات. الـ Web app موقع تستخدم منه برنامج من أي جهاز متصل.</div>
-  <h3>البحث وأنواع المواقع</h3>
-  <p>Search engine بيدور على موضوع. Subject directory بيرتب الصفحات في تصنيفات. من أنواع المواقع: portal, blog, wiki, business/marketing. الويكي أي حد يقدر يعدلها. لازم تتأكد من دقة أي معلومة على النت.</p>
-  <h3>Multimedia و التجارة</h3>
-  <p>Multimedia نص مع صور أو حركة أو صوت أو فيديو أو VR. Thumbnail صورة مصغرة. Streaming تشغيل وإنت بتستقبل. Plug-in بيوسع إمكانيات المتصفح.</p>
-  <p>Web publishing: plan → design → create → deploy → maintain.</p>
-  <p>E-commerce صفقة على شبكة إلكترونية. B2C شركة لمستهلك. C2C مستهلك لمستهلك. B2B شركة لشركة، وده أكبر حجم.</p>
-  <h3>خدمات تانية و Netiquette</h3>
-  <p>E-mail، mailing list، IM، chat، VoIP مكالمة صوت على الإنترنت، FTP رفع وتنزيل ملفات، newsgroup محتاج newsreader، message board جوه المتصفح.</p>
-  <p><b>Netiquette</b> أدب التعامل على النت. ابعد عن الـ flames، ومتكتبش كله كابيتال لأنه بيتقري كإنك بتزعق.</p>
-  <div class="remember"><b>خلاصة Chapter 2.</b> Internet = networks. Web = pages. IP وdomain بيحددوا الجهاز. URL بيحدد الصفحة.</div>
+  <h3>العناوين ومقارنة الميدترم المهمة</h3>
+  <ul>
+    <li><b>IP address (امتحان 2025):</b> رقم فريد بيميز كل جهاز على الإنترنت (4 أرقام بينهم نقط مش فواصل).</li>
+    <li><b>Domain name:</b> النسخة النصية من الـ IP وآخره TLD زي .com و .edu. <b>URL:</b> العنوان الفريد لصفحة الويب. <b>HTTP:</b> قواعد نقل الصفحات.</li>
+    <li><b>مقارنة الميدترم:</b> <b>Web server</b> = كمبيوتر بيبعت الصفحات | <b>Web site</b> = مجموعة صفحات مترابطة | <b>Web application (امتحان 2025)</b> = موقع يخليك تستخدم برنامج من أي جهاز متصل بالنت.</li>
+    <li><b>Link:</b> وصلة لصفحة تانية. <b>Search engine:</b> بيدور على موضوع. <b>Subject directory:</b> بيصنف الصفحات في فئات. <b>Wiki:</b> موقع تعاوني أي حد يعدله.</li>
+  </ul>
+  <h3>Multimedia والتجارة الإلكترونية والخدمات</h3>
+  <ul>
+    <li><b>Streaming (امتحان 2024):</b> نقل مستمر يخليك تشغل الملف وهو بيتحمل. <b>Plug-in:</b> برنامج يوسع إمكانيات المتصفح.</li>
+    <li><b>Web publishing (5 خطوات بالترتيب):</b> Plan ← Analyze &amp; Design ← Create ← Deploy ← Maintain.</li>
+    <li><b>E-commerce:</b> B2C (شركة لمستهلك)، C2C (مستهلك لمستهلك زي المزادات)، B2B (شركة لشركة، وده الأكبر في الحجم).</li>
+    <li><b>VoIP (امتحان 2024):</b> كلام صوتي على الإنترنت. <b>FTP:</b> رفع وتنزيل ملفات. <b>Message board:</b> منتدى ويب أسهل من الـ newsgroup. <b>Netiquette:</b> أدب التعامل على النت (ابعد عن الـ flames والكلام كله كابيتال).</li>
+  </ul>
 `,
 ch3: `
   <p class="kicker">شرح بالمصري · Chapter 3</p>
-  <h2>برامج التطبيقات</h2>
-  <p>Application software بيساعد المستخدم ينجز شغل أو مهام شخصية: بيزنس، جرافيكس، بيت وتعليم، واتصالات.</p>
-  <h3>أشكال البرامج</h3>
+  <h2>برامج التطبيقات (Application Software)</h2>
+  <p><b>Application software</b> برامج بتساعد المستخدم يبقى منتج أكتر أو يعمل مهام شخصية (4 فئات: Business، Graphics &amp; Multimedia، Home/Personal/Educational، Communications).</p>
+  <div class="remember"><b>امتحان 2025.</b> <b>System software</b> هو الواجهة (interface) بين المستخدم وApplication software والهاردوير. وأول ما الجهاز يفتح الـ OS بيتحمل من الهارد للذاكرة.</div>
+  <h3>الـ 7 أشكال للبرامج (سؤال مقالي في بنك الأسئلة)</h3>
   <ul>
-    <li><b>Packaged:</b> جاهز لناس كتير، زي Microsoft Office.</li>
-    <li><b>Custom:</b> معمول مخصوص لشركة أو مجال.</li>
-    <li><b>Web application:</b> بتستخدمه من المتصفح، زي Google Docs.</li>
-    <li><b>Open source:</b> تقدر تستخدمه وتعدله وتعيد توزيعه.</li>
-    <li><b>Shareware:</b> مجاني لفترة تجربة وبعدين تدفع.</li>
+    <li><b>Packaged:</b> جاهز ومطبوع لناس كتير وعليه حقوق (MS Office).</li>
+    <li><b>Custom:</b> متفصل مخصوص لشركة أو مجال.</li>
+    <li><b>Web application (امتحان 2025):</b> موقع بتشغل منه البرنامج من أي جهاز متصل بالنت.</li>
+    <li><b>Open source:</b> متاح تستخدمه وتعدل كوده وتعيد توزيعه وغالباً مجاني.</li>
+    <li><b>Shareware:</b> مجاني لفترة تجربة وبعدين تدفع (عليه copyright).</li>
     <li><b>Freeware:</b> مجاني بس عليه copyright.</li>
-    <li><b>Public-domain:</b> متبرع بيه ومفيش copyright.</li>
+    <li><b>Public-domain:</b> مجاني ومن غير أي قيود copyright.</li>
   </ul>
-  <div class="trap"><b>متلخبطش.</b> Freeware مجاني وعليه حقوق. Public-domain من غير حقوق. Shareware تجربة وبعدين فلوس.</div>
-  <p>System software هو الواجهة بين المستخدم والبرامج والهاردوير. الـ OS بيفضل في الـ memory طول التشغيل، وأول ما تفتح الجهاز بيتحمّل من الهارد للذاكرة.</p>
-  <h3>برامج البيزنس</h3>
-  <p>Word processing للمستندات. Create تدخل محتوى، Edit تعدل المحتوى، Format تغير الشكل زي الخط. Spreadsheet صفوف وأعمدة وحسابات؛ الصفوف والأعمدة مع بعض worksheet. Database بيانات منظمة؛ الصف record والعمود field؛ الـ query طلب بيانات معينة. Presentation عرض لمجموعة. Software suite برامج متباعة مع بعض.</p>
-  <h3>باقي الأنواع</h3>
-  <p>جرافيكس: CAD وpaint وphoto editing. بيت: personal finance وtax وentertainment. اتصالات: browser وemail وVoIP. Online Help هو دليل الاستخدام الإلكتروني. Distance learning التعليم في مكان والتعلم في مكان تاني.</p>
-  <div class="remember"><b>خلاصة Chapter 3.</b> Application software بيعمل مهام المستخدم. احفظ أنواع الرخص. Web apps بتشتغل من المتصفح.</div>
+  <h3>برامج البيزنس والأدوات</h3>
+  <p><b>Business software (امتحان 2025):</b> Word (Create إنشاء / Edit تعديل المحتوى / Format تغيير الشكل)، Spreadsheet (صفوف وأعمدة = worksheet جوه workbook)، Database (الصف record والعمود field وquery للاستعلام)، Presentation، Note taking، Software suite (مجموعة برامج مع بعض)، PIM (تقويم وعناوين ومفكرة)، Project management، Accounting، Document management.</p>
+  <p><b>Graphics:</b> CAD للتصميم الهندسي، DTP، Paint، Photo editing. <b>أدوات التعلم:</b> Online Help (دليل إلكتروني)، WBT، Distance learning (التعليم في مكان والمتعلم في مكان تاني).</p>
 `,
 ch4: `
   <p class="kicker">شرح بالمصري · Chapter 4</p>
-  <h2>جوه الجهاز</h2>
-  <p>الـ system unit هو الصندوق اللي فيه الأجزاء الإلكترونية. جوه الديسكتوب غالبًا: drive bays, power supply, sound card, video card, processor, memory.</p>
-  <p>الـ motherboard اللوحة الرئيسية. الـ chip قطعة سيليكون عليها دوائر متكاملة.</p>
-  <h3>Processor / CPU</h3>
-  <p>الـ CPU بيفسر وينفذ أوامر التشغيل. جواه جزئين مهمين:</p>
+  <h2>مكونات وحدة النظام (System Unit)</h2>
+  <p><b>Motherboard (امتحان 2025):</b> اللوحة الرئيسية في الـ system unit والرقائق (chips) عليها دوائر متكاملة. <b>CPU</b> فيه جزئين: <b>Control Unit (CU)</b> بيوجه وينسق، و<b>ALU (ميدترم و 2024)</b> بيعمل الحساب والمقارنة والمنطق.</p>
+  <div class="trap"><b>أكبر فخ في 2024 و 2025!</b> <b>Machine Cycle:</b> Fetch (يجيب الأمر من الذاكرة) ← Decode (يترجم الأمر لإشارات) ← Execute (ينفذ في الـ ALU) ← Store (يكتب النتيجة في الذاكرة). اللي بيترجم هو <b>Decode</b> مش Fetch!</div>
+  <h3>تمثيل البيانات والذاكرة</h3>
   <ul>
-    <li><b>Control unit:</b> بيوجه وينسق أغلب العمليات.</li>
-    <li><b>ALU:</b> بيعمل الحساب والمقارنة والمنطق.</li>
+    <li><b>Binary:</b> 0 و 1 (ميدترم). <b>Byte = 8 bits</b> (4 bytes = 32 bits في الميدترم). <b>ASCII:</b> أشهر نظام ترميز. سرعة الـ clock بالـ GHz.</li>
+    <li><b>Volatile (RAM):</b> بتضيع لما الكهربا تفصل، وبتشيل أكتر من برنامج في نفس الوقت لو مساحتها كافية (امتحان 2025). <b>Nonvolatile:</b> ROM (firmware دائم — 2024 و 2025)، Flash memory، CMOS.</li>
+    <li><b>مقارنة SRAM و DRAM و MRAM (سؤال مقالي في بنك الأسئلة):</b> SRAM (ترانزستورات، أسرع، أغلى، متطايرة، للـ Cache) | DRAM (مكثفات وترانزستورات، أرخص، متطايرة، للـ RAM الرئيسية) | MRAM (مغناطيسية، <b>غير متطايرة Non-volatile</b>).</li>
+    <li><b>Cache (ميدترم و 2024):</b> بتسرع الجهاز بتخزين الداتا المستخدمة كتير. <b>Access time (2024 و 2025):</b> بالنانو ثانية — <b>الذاكرة أسرع بكتير من التخزين!</b></li>
   </ul>
-  <p>Multi-core يعني أكتر من نواة. Dual اتنين، Quad أربعة. المكسب شغل على التوازي، مش إن كل نواة أسرع من المعالج الواحد.</p>
-  <h3>Machine cycle</h3>
-  <p>Fetch يجيب الأمر. Decode يترجمه لإشارات. Execute ينفذه. Store يحفظ النتيجة.</p>
-  <div class="trap"><b>دورتين مختلفتين.</b> Information processing cycle: input, process, output, storage. Machine cycle: fetch, decode, execute, store. Fetching مش ترجمة. الترجمة هي decoding.</div>
-  <p>System clock بينظم التوقيت. السرعة بتتقاس بـ GHz.</p>
-  <h3>تمثيل البيانات</h3>
-  <p>أغلب الأجهزة digital: on أو off. Binary فيه 0 و1. الـ bit أصغر وحدة. 8 bits = byte = حرف غالبًا. ASCII أشهر نظام ترميز. 4 bytes = 32 bits.</p>
-  <p>KB = 1024 bytes. MB حوالي مليون. GB حوالي مليار. TB حوالي تريليون.</p>
-  <h3>Memory</h3>
-  <ul>
-    <li><b>Volatile:</b> بتضيع لما الكهربا تفصل. RAM المثال الأساسي.</li>
-    <li><b>Nonvolatile:</b> بتفضل. ROM وflash وCMOS.</li>
-    <li>DRAM أرخص وللذاكرة الرئيسية. SRAM أسرع وأغلى وللـ cache. MRAM مغناطيسية وغير متطايرة.</li>
-    <li><b>Cache</b> بتخزن الأوامر والداتا المستخدمة كتير عشان تسرع الجهاز.</li>
-    <li><b>ROM</b> بيانات دائمة. Firmware برنامج مكتوب بشكل دائم.</li>
-    <li>Access time وقت قراءة الذاكرة، وبيتقاس بالنانو ثانية. الذاكرة أسرع من التخزين.</li>
-  </ul>
-  <h3>Ports و buses</h3>
-  <p>Expansion slot مكان كارت إضافي. Port مكان توصيل الطرف. Connector بيربط الكابل بالبورت. USB يوصل لحد 127 جهاز. Bus قناة تواصل بين الأجزاء. Power supply بيحول AC لـ DC.</p>
-  <p>قبل التنضيف: اقفل الجهاز وافصله وافصل الكابلات.</p>
-  <div class="remember"><b>خلاصة Chapter 4.</b> CPU = control unit + ALU. الدورة: fetch, decode, execute, store. RAM متطايرة. Cache سريعة.</div>
+  <h3>Ports و Buses</h3>
+  <p><b>Port</b> مكان توصيل الطرف، <b>Connector</b> بيربط الكابل بالبورت. <b>USB</b> يوصل لحد 127 جهاز. <b>Bluetooth</b> موجات راديو (لكن <b>Serial</b> سلكي مش راديو — 2024). <b>MIDI</b> للآلات الموسيقية. <b>Power supply</b> بيحول AC لـ DC. قبل التنضيف اقفل الجهاز وافصل الكهربا والكابلات.</p>
 `,
 ch5: `
-  <p class="kicker">شرح بالمصري · Chapter 5</p>
-  <h2>الإدخال والإخراج</h2>
-  <p><b>Input</b> أي data وأوامر بتدخل ذاكرة الكمبيوتر. <b>Output</b> data اتعلجت وبقت مفيدة وبتتوصل للناس.</p>
-  <h3>الكيبورد وأجهزة التأشير</h3>
-  <p>الكيبورد فيه مفاتيح للكتابة وfunction keys وأسهم و keypad. Ergonomic بيقلل إصابات الإيد. الماوس أشهر pointing device. كمان trackball وtouchpad وpointing stick وtouch screen وpen input.</p>
-  <h3>إدخال تاني</h3>
-  <p>كاميرا رقمية، مايك للصوت، webcam، scanner عشان تحوّل الورق لملف رقمي. OCR بيقرا الحروف. OMR بيقرا العلامات. RFID موجات راديو على تاج. MICR حبر ممغنط والبنوك بتستخدمه في الشيكات. Biometrics بصمة ووش وعين. POS وATM أمثلة terminals.</p>
-  <h3>الشاشات والطابعات</h3>
-  <p>LCD سائل. CRT أنبوبة قديمة. جودة الشاشة: resolution, response time, brightness, dot pitch, contrast ratio.</p>
-  <p>دقة الطابعة بتتقاس بـ dpi. Nonimpact مش بتضرب الورق: inkjet وlaser وphoto وthermal. Impact بتضرب شريط حبر: dot-matrix وline printer. MFP بتطبع وتسكان وتعمل كوبي.</p>
-  <p>سماعات وheadphones وearbuds. Projector يعرض على شاشة أكبر. Interactive whiteboard سبورة تفاعلية.</p>
-  <div class="remember"><b>خلاصة Chapter 5.</b> Input بيدخل الذاكرة. Output بيطلع معلومات. الماسح للورق. المايك للصوت. الشاشة output مش input.</div>
+  <p class="kicker">شرح بالمصري · Chapter 5 (الجزئين: إدخال وإخراج)</p>
+  <h2>أجهزة الإدخال والإخراج (Input &amp; Output)</h2>
+  <h3>الجزء الأول: الإدخال (Input)</h3>
+  <ul>
+    <li>الكيبورد المكتبي غالباً 101–105 مفتاح (منها toggle keys زي NUM LOCK). <b>Ergonomic keyboard</b> بيقلل إصابات الرسغ والإيد.</li>
+    <li><b>أجهزة التأشير:</b> Mouse (سلكي أو لاسلكي — Mock)، Trackball (ثابت)، Touchpad، Pointing stick (زي أستيكة القلم).</li>
+    <li><b>فخ امتحان 2025!</b> اللوحة البلاستيكية الإلكترونية المسطحة بتاعة المهندسين والرسامين اسمها <b>Graphics tablet</b> مش Stylus! القلم نفسه هو الـ Stylus.</li>
+    <li><b>Webcam (امتحان 2025):</b> كاميرا فيديو رقمية لتصوير فيديو وصور وبث مباشر ومكالمات فيديو.</li>
+    <li><b>Scanner (ميدترم):</b> يحول الورق لملف رقمي. <b>Microphone (ميدترم):</b> يدخل الصوت.</li>
+    <li><b>OCR:</b> يقرا حروف مطبوعة. <b>OMR:</b> يقرا علامات يدوية (دواير الامتحان). <b>MICR:</b> حبر ممغنط لشيكات البنوك. <b>Bar code:</b> ليزر. <b>RFID:</b> موجات راديو (مش ليزر!). <b>Biometrics:</b> بصمة ووش وعين وصوت.</li>
+  </ul>
+  <h3>الجزء الثاني: الإخراج (Output)</h3>
+  <ul>
+    <li><b>Monitor (ميدترم):</b> جهاز إخراج مش إدخال! جودة LCD: resolution, response time, brightness, dot pitch, contrast ratio. فيه كمان Plasma و CRT.</li>
+    <li><b>الطابعات (امتحان 2024 + Mock):</b> الدقة بـ <b>dpi</b> (أعلى dpi = جودة أعلى).
+      <ul>
+        <li><b>Nonimpact (مش بتضرب الورق):</b> Ink-jet (رش حبر)، Laser (سريعة وجودة عالية)، Photo (PictBridge للطباعة مباشرة من الكاميرا)، Thermal، Mobile، Plotter، MFP (الكل في واحد).</li>
+        <li><b>Impact (بتضرب شريط حبر):</b> Dot-matrix و Line printer (بتطبع سطر كامل مرة واحدة).</li>
+      </ul>
+    </li>
+    <li><b>Earbuds</b> جوه قناة الأذن، <b>Headphones</b> بره الأذن. <b>Interactive whiteboard</b> سبورة لمس تعرض شاشة الكمبيوتر. لذوي الاحتياجات: Head-mounted pointer (إدخال) و Braille printer (إخراج).</li>
+  </ul>
 `,
 ch6: `
   <p class="kicker">شرح بالمصري · Chapter 6</p>
-  <h2>التخزين</h2>
-  <p>Storage بيحفظ الداتا للمستقبل. Medium المادة نفسها. Device الجهاز اللي بيكتب ويقرا. Capacity عدد البايتات.</p>
+  <h2>أنواع التخزين (Types of Storage)</h2>
   <ul>
-    <li><b>Reading:</b> من التخزين للذاكرة.</li>
-    <li><b>Writing:</b> من الذاكرة للتخزين.</li>
+    <li><b>Reading (فتح ملف):</b> من التخزين للذاكرة. <b>Writing (حفظ ملف — امتحان 2024):</b> من الذاكرة للتخزين (مش العكس!).</li>
+    <li><b>Hard disk:</b> وسط تخزين مغناطيسي (امتحان 2024)، وتقدر تقرا وتكتب عليه أي عدد من المرات (امتحان 2025). التسجيل إما Longitudinal (أفقي) أو Perpendicular (رأسي).</li>
+    <li><b>Head crash:</b> لما رأس القراءة تلمس الطبق (فلازم backup). المسافة الطبيعية حوالي <b>3 أجزاء من المليون من البوصة</b> مش 1/10 بوصة (امتحان 2024)!</li>
+    <li><b>RAID (امتحان 2024):</b> هاردين أو أكتر متجمعين مع بعض. <b>NAS:</b> سيرفر شبكي هدفه الوحيد التخزين. <b>Disk controllers:</b> SATA, EIDE, SCSI, SAS (لكن <b>UMD مش controller</b>!).</li>
+    <li><b>SSD (ميدترم + Mock مقالي):</b> تخزين ثانوي بدون أجزاء متحركة؛ 4 مميزات: وصول أسرع، نقل أسرع، حرارة وكهربا أقل، عمر أطول.</li>
+    <li><b>Cloud Storage (مقالي 2025 + 2024):</b> خدمة إنترنت للتخزين (مثل Amazon EC2 &amp; S3). أسبابها: تفتح ملفاتك من أي جهاز، نسخ احتياطي خارجي (offsite backup)، مشاركة الملفات مع غيرك، تخزين ملفات كبيرة فوراً.</li>
+    <li><b>Optical discs:</b> CD-ROM (قراءة فقط)، CD-R (كتابة بدون مسح)، CD-RW (كتابة ومسح)، BD-ROM (100 GB).</li>
+    <li><b>Tape drive</b> بيقرا ويكتب على الـ Tape. <b>Smart card</b> فيها معالج دقيق. <b>Microfilm</b> أطول عمر افتراضي (امتحان 2024).</li>
   </ul>
-  <div class="trap"><b>Save و Open.</b> فتح الملف بيقراه للذاكرة. الحفظ بيكتبه من الذاكرة للتخزين.</div>
-  <h3>Hard disks</h3>
-  <p>أقراص ممغنطة. الرأس قريب جدًا من الطبق، أقرب بكتير من عُشر بوصة. Head crash لما الرأس تلمس الطبق. Hard disk وسط تخزين مغناطيسي. RAID أكتر من هارد مع بعض. NAS سيرفر تخزين على الشبكة. Disk controller زي SATA وEIDE وSCSI وSAS. UMD مش نوع controller.</p>
-  <h3>Flash و Cloud و Optical</h3>
-  <p>SSD فلاش من غير أجزاء متحركة، أسرع وأبرد. Cloud storage خدمة نت تحفظ ملفاتك وتفتحها من أي جهاز. الأقراص الضوئية بتتكتب وتتقرى بالليزر: CD-ROM قراءة فقط، CD-R كتابة مرة، CD-RW يتمسح.</p>
-  <h3>تخزين تاني</h3>
-  <p>Tape شريط ممغنط، واللي بيقراه tape drive. Smart card فيها معالج. Microfilm عمره أطول في امتحان الفاينال.</p>
-  <div class="remember"><b>خلاصة Chapter 6.</b> التخزين طويل المدى. الهارد مغناطيسي. SSD فلاش. RAM مش storage.</div>
 `,
 ch7: `
-  <p class="kicker">شرح بالمصري · Chapter 7</p>
-  <h2>نظام التشغيل والبرامج المساعدة</h2>
-  <p>System software نوعين: operating systems وutility programs.</p>
-  <h3>وظائف الـ OS</h3>
-  <p>يشغل ويقفل، يوفر واجهة، يدير البرامج والذاكرة، ينسق المهام، يضبط الأجهزة، يراقب الأداء، ويأمّن الجهاز.</p>
+  <p class="kicker">شرح بالمصري · Chapter 7 (شابتر فاينال أساسي)</p>
+  <h2>أنظمة التشغيل والبرامج المساعدة (OS &amp; Utilities)</h2>
+  <p><b>System software</b> نوعين: <b>Operating Systems</b> و<b>Utility Programs</b> (الـ utility مش application software — امتحان 2025!).</p>
   <ul>
-    <li><b>Booting</b> تشغيل أو إعادة تشغيل. Cold boot من فصل كامل. Warm boot ريستارت من النظام.</li>
-    <li>الـ OS بيتحمّل من الهارد للذاكرة كل مرة.</li>
-    <li><b>Sleep</b> يحفظ الشغل في RAM ويدخل توفير طاقة. <b>Hibernate</b> يحفظ على الهارد ويقفل الكهربا.</li>
-    <li><b>GUI</b> قوائم وصور. Command-line أوامر مكتوبة.</li>
-    <li>Multitasking أكتر من برنامج. Multiprocessing أكتر من معالج، وهدفه زيادة السرعة.</li>
-    <li>Virtual memory جزء من التخزين بيتستخدم كأنه RAM، وأبطأ من RAM الحقيقية.</li>
-    <li>Password مجموعة حروف سرية مربوطة باسم المستخدم.</li>
-    <li>Plug and Play النظام يضبط الجهاز الجديد لوحده.</li>
+    <li><b>Booting (2024 و 2025):</b> عند التشغيل الـ OS بيتحمّل من <b>الهارد ديسك إلى الذاكرة</b> (مش العكس!). Cold boot من فصل كامل، Warm boot ريستارت من النظام.</li>
+    <li><b>Sleep vs Hibernate (مقالي Mock):</b> Sleep يحفظ في RAM (طاقة قليلة). Hibernate يحفظ على الهارد ويفصل الكهربا.</li>
+    <li><b>GUI (2024):</b> قوائم وصور. <b>Multitasking (2024):</b> برنامج واحد في الواجهة (foreground) والباقي في الخلفية (background). <b>Multiprocessing (2024):</b> معالجين أو أكتر لزيادة السرعة.</li>
+    <li><b>Virtual memory (2024):</b> جزء من التخزين بيتستخدم كـ RAM زيادة، وهو <b>أبطأ من الـ RAM</b>. <b>Plug and Play (2024):</b> النظام يضبط الجهاز الجديد تلقائياً.</li>
+    <li><b>Performance monitor (2024 و 2025):</b> برنامج يعرض تقارير الموارد. <b>Network administrator (2024):</b> شخص مش برنامج! <b>Password (2024):</b> حروف سرية مرتبطة باسم المستخدم.</li>
+    <li><b>3 أنواع أنظمة التشغيل:</b> Stand-alone (Windows أول نسخة نص التمانينات، Mac، Linux مفتوح المصدر)، Server، Embedded (على ROM chip). <b>Wireless مش نوع OS!</b></li>
+    <li><b>Utility programs (مقالي 2025):</b> برامج نظام لمهام الصيانة: File manager، Disk cleanup، <b>Disk defragmenter</b> (يعيد ترتيب الملفات لأن الـ <b>Fragmentation</b> بيبطّأ الجهاز — 2025)، Backup/Restore، Uninstaller، Firewall، Antivirus (بيحمي من الفيروسات والـ worms والـ Trojans — 2024)، Pop-up blocker (2024).</li>
+    <li><b>المالوير:</b> Virus (يضر)، Worm (ينسخ نفسه باستمرار)، Trojan horse (يستخبى جوه برنامج شكله سليم)، Spyware (يتجسس في السر)، Adware (إعلانات).</li>
   </ul>
-  <h3>أنواع أنظمة التشغيل</h3>
-  <p>Stand-alone زي Windows وMac وLinux. أول Windows في نص التمانينات. Server OS للشبكات. Embedded على شريحة ROM. Wireless مش نوع OS.</p>
-  <h3>Utilities و malware</h3>
-  <p>File manager، disk cleanup، defragmenter يعيد ترتيب الملفات مش تشخيص، backup نسخة احتياطي، firewall، antivirus، pop-up blocker.</p>
-  <p>Virus برنامج مؤذي. Worm ينسخ نفسه. Trojan يستخبى في برنامج شكله سليم. Spyware يجمع معلومات في السر. Adware إعلانات.</p>
-  <div class="remember"><b>خلاصة Chapter 7.</b> الـ OS بيشغل الجهاز. احفظ boot وsleep وhibernate وGUI وvirtual memory وأسماء المالوير.</div>
 `,
 ch9: `
-  <p class="kicker">شرح بالمصري · Chapter 9</p>
-  <h2>قواعد البيانات</h2>
-  <p>Database مجموعة بيانات منظمة تقدر توصلها وتسترجعها وتستخدمها. Data خام. Information معالجة ومفيدة.</p>
-  <p>DBMS ينشئ القاعدة، يضيف ويعدل ويمسح، ويرتب ويسترجع، ويعمل forms وreports. Data integrity جودة البيانات. GIGO: دخل زبالة يطلع زبالة.</p>
-  <h3>معلومات ليها قيمة</h3>
-  <p>Accurate, verifiable, timely, organized, accessible, useful, cost-effective.</p>
-  <h3>هرم البيانات</h3>
-  <p>Character → field → record → file. Field size أقصى عدد حروف في الحقل. Primary key بيميز كل record. في الجدول الصف record والعمود field.</p>
-  <h3>File processing ضد Database</h3>
-  <p>في الملفات القديمة كل قسم له ملفاته، وفي تكرار وعزل. في قاعدة البيانات البيانات مشتركة والتكرار أقل. التكرار بيزود الأخطاء مش بيقللها. المستخدم مش بيعدل كل الملفات.</p>
-  <h3>أدوات وأنواع</h3>
-  <p>Data dictionary بيانات عن الملفات والحقول. Query طلب بيانات. SQL لغة الاستعلام. Relational جداول صفوف وأعمدة. Relationship رابط جوه البيانات. DA يصمم. DBA يدير الأمن والنسخ والأداء.</p>
-  <div class="remember"><b>خلاصة Chapter 9.</b> Database بيانات منظمة. DBMS بيشارك البيانات ويقلل التكرار. الجداول العلائقية بتستخدم keys وSQL.</div>
+  <p class="kicker">شرح بالمصري · Chapter 9 (شابتر فاينال أساسي)</p>
+  <h2>إدارة قواعد البيانات (Managing a Database)</h2>
+  <ul>
+    <li><b>Database (2024):</b> بيانات منظمة للوصول والاسترجاع والاستخدام. <b>DBMS (2025):</b> برنامج ينشئ القاعدة ويضيف ويعدل ويمسح ويرتب ويسترجع ويعمل forms و reports. <b>GIGO:</b> دخل غلط يطلع غلط.</li>
+    <li><b>7 صفات للمعلومة القيمة:</b> Accurate, Verifiable, Timely, Organized, Accessible, Useful, Cost-effective.</li>
+    <li><b>هرم البيانات:</b> Character ← Field (عمود) ← Record (صف) ← Data File ← Database. <b>Field size (2024)</b> = أقصى عدد حروف (Maximum مش minimum). <b>Primary key (مقالي 2025):</b> حقل يميز كل سجل بشكل فريد.</li>
+    <li><b>الصيانة والتحقق:</b> صيانة القاعدة مهمة مستمرة تُقاس ضد أهداف الشركة (امتحان 2025). <b>Validation checks:</b> Alphabetic/numeric، Range (في نطاق)، Consistency (حقلين متوافقين)، Completeness (الحقل المطلوب مش فاضي)، Check digit.</li>
+    <li><b>File Processing vs Database (مقالي Mock + 2024):</b> في الملفات كل قسم لوحده وتكرار وعزل (التكرار بيزود الأخطاء!). في القاعدة البيانات مشتركة وتعديلها في مكان واحد بس (لكنها ممكن تكون أكثر عرضة للخطر لأنها مركزية).</li>
+    <li><b>أدوات DBMS و 4 طرق الاسترجاع (مقالي 2025):</b> Data dictionary (بيانات عن الملفات والحقول — 2024)، Query (طلب بيانات)، SQL (Structured Query Language — 2024 و 2025)، QBE، Form، Report generator. معظم الـ DBMSs بتحدد صلاحيات لكل حقل (امتحان 2025).
+      <br><b>طرق الاسترجاع (مقالي 2025):</b> (1) <b>Backup</b> (نسخة)، (2) <b>Log</b> (سجل التعديلات)، (3) <b>Recovery utility</b> (يستخدم الـ log/backup للاسترجاع)، (4) <b>Continuous backup</b> (نسخ عند كل تغيير).</li>
+    <li><b>Relational (2024):</b> جداول صفوف وأعمدة، و<b>Relationship</b> رابط جوه البيانات. <b>OODB</b> تستخدم OQL. <b>Data warehouse</b> لتحليل المعاملات التاريخية والحالية. <b>Web database</b> على database server. <b>DA</b> يصمم الحقول والعلاقات والصلاحيات؛ <b>DBA</b> يدير القاموس والأمن والأداء والنسخ الاحتياطي.</li>
+  </ul>
 `,
 ch11: `
-  <p class="kicker">شرح بالمصري · Chapter 11</p>
-  <h2>تطوير الأنظمة ولغات البرمجة</h2>
-  <p>System مكونات بتشتغل مع بعض لهدف واحد. Information system: hardware, software, data, people, procedures. SDLC مراحل بناء النظام.</p>
-  <h3>إدارة المشروع</h3>
-  <p>قسّم الشغل لمراحل، دخّل المستخدمين، وحط معايير. Gantt chart أعمدة وقت. PERT فيه اعتماديات. Feasibility: operational, schedule, technical, economic.</p>
-  <h3>مراحل SDLC</h3>
-  <ol>
-    <li><b>Planning</b> أول مرحلة: اللجنة تراجع الطلبات وتكون فريق.</li>
-    <li><b>Analysis</b> فهم المشكلة واقتراح حل.</li>
-    <li><b>Design</b> شراء الأجهزة وتصميم التفاصيل. Prototype نموذج شغال. CASE أدوات تساعد التطوير.</li>
-    <li><b>Implementation</b> برمجة وتركيب واختبار وتدريب وتحويل.</li>
-    <li><b>Operation, support, and security</b> صيانة ومراقبة وأمن.</li>
-  </ol>
-  <div class="trap"><b>أسماء الاختبارات.</b> Unit برنامج واحد. Systems كل برامج التطبيق مع بعض. Integration التطبيق مع تطبيقات تانية. Acceptance مستخدمين حقيقيين وبيانات حقيقية.</div>
-  <h3>اللغات</h3>
-  <p>Machine language ثنائي والجهاز بيفهمه مباشرة. Assembly رموز. Procedural 3GL زي C وCOBOL. Compiler يترجم البرنامج كله الأول. Interpreter جملة جملة. المترجم عادة أسرع. OOP تعيد استخدام objects. SQL لغة 4GL. HTML markup مش scripting. JavaScript scripting.</p>
-  <h3>دورة البرنامج وهياكل التحكم</h3>
-  <p>ست خطوات: analyze, design, validate, implement, test, document. Sequence ترتيب. Selection اختيار حسب شرط. Repetition تكرار.</p>
-  <div class="remember"><b>خلاصة Chapter 11.</b> SDLC خمس مراحل. اللغات من machine لـ 4GL. البرامج فيها sequence وselection وrepetition.</div>
+  <p class="kicker">شرح بالمصري · Chapter 11 (أعلى وزن في الفاينال)</p>
+  <h2>تطوير النظم ولغات البرمجة (SDLC &amp; Languages)</h2>
+  <h3>الجزء الأول: تطوير النظم (SDLC)</h3>
+  <ul>
+    <li><b>Information System (2025):</b> Hardware + Software + Data + People + Procedures لإنتاج معلومات جيدة.</li>
+    <li><b>SDLC (2025):</b> 5 مراحل بالترتيب: (1) <b>Planning</b> (أول مرحلة — تكوين فريق المشروع)، (2) <b>Analysis</b> (تحقيق أولي + تحليل تفصيلي ← System proposal: Packaged / Custom / Outsourcing)، (3) <b>Design</b> (شراء HW/SW بـ RFQ/RFP/RFI + تصميم تفصيلي + <b>Prototype</b> نموذج شغال + <b>CASE tools</b>)، (4) <b>Implementation (2025)</b> (برمجة، اختبار، تدريب، تحويل)، (5) <b>Operation, Support &amp; Security</b> (صيانة وأمن و<b>Encryption</b> تشفير).</li>
+    <li><b>Feasibility (4 اختبارات):</b> Operational, Schedule, Technical, Economic. أدوات الجدولة: <b>Gantt chart</b> و <b>PERT chart</b>.</li>
+    <li><b>4 أنواع اختبار (2024 + Mock):</b> Unit (برنامج واحد) | Systems (برامج التطبيق مع بعض) | <b>Integration</b> (مع تطبيقات تانية) | <b>Acceptance</b> (بيانات حقيقية).</li>
+    <li><b>4 استراتيجيات تحويل (2025 + Mock):</b> <b>Direct</b> (توقف القديم وتبدأ الجديد في تاريخ محدد) | <b>Parallel</b> (الاتنين مع بعض فترة) | <b>Phased</b> (على مراحل) | <b>Pilot</b> (فرع/قسم واحد الأول).</li>
+  </ul>
+  <h3>الجزء الثاني: لغات البرمجة وهياكل التحكم</h3>
+  <ul>
+    <li><b>1GL Machine language:</b> ثنائي والكمبيوتر بيفهمه مباشرة. <b>2GL Assembly:</b> رموز بتتحول لـ machine language (مش العكس — 2024!). <b>3GL Procedural:</b> C و COBOL. <b>4GL:</b> SQL.</li>
+    <li><b>Compiler vs Interpreter (مقالي 2025 + Mock + 2024):</b> Compiler يترجم البرنامج كله الأول وأسرع في التنفيذ. Interpreter يترجم وينفذ سطر بسطر.</li>
+    <li><b>OOP (2024):</b> أهم ميزة إعادة استخدام وتعديل الـ objects (Java, C++, C#, .NET). <b>C++</b> فيها C + objects.</li>
+    <li><b>الويب (2024):</b> <b>HTML</b> لغة تنسيق/markup <b>مش scripting</b>! لغات الـ scripting: JavaScript, Perl, PHP, Rexx, Tcl, VBScript.</li>
+    <li><b>6 خطوات تطوير البرنامج:</b> Analyze ← Design ← Validate ← Implement ← Test ← Document.</li>
+    <li><b>3 هياكل تحكم (2024 + Mock):</b> <b>Sequence</b> (بالترتيب)، <b>Selection</b> (اختيار حسب شرط: if-then-else / case)، <b>Repetition</b> (تكرار طالما الشرط متحقق).</li>
+  </ul>
 `
 };
 
 window.CARD_AR = {
   ch1: [
-    "معرفة وفهم الكمبيوتر واستخداماته.",
-    "جهاز إلكتروني بيمشي بأوامر في ذاكرته عشان ياخد ويعالج ويطلع ويخزن data.",
-    "Data خام. Information معالجة ومنظمة ومفيدة.",
-    "Input, output, system unit, storage, communications.",
-    "متوصل بشبكة.",
-    "Blog مقالات يوميات. Podcast صوت يتتحميل.",
-    "جهاز يتحكم في موارد الشبكة ويوفر تخزين مركزي.",
-    "كمبيوتر لغرض واحد جوه منتج أكبر.",
-    "مكتب صغير أو شغل من البيت: أقل من 50 موظف أو عمل حر.",
-    "تقليل كهربا ومخلفات الكمبيوتر."
+    "معرفة وفهم الحاسوب واستخداماته.",
+    "جهاز إلكتروني يعمل بتعليمات مخزنة في ذاكرته لاستقبال البيانات ومعالجتها وإخراجها وتخزينها.",
+    "Data خام. Information بيانات معالجة ومنظمة ومفيدة.",
+    "إدخال ← معالجة ← إخراج ← تخزين (ومعاهم الاتصالات).",
+    "Input, Output, System Unit, Storage, Communications.",
+    "Hardware أجزاء مادية. Software أوامر توجه الجهاز.",
+    "أنظمة التشغيل (OS) والبرامج المساعدة (Utilities).",
+    "تقليل استهلاك الكهربا والمخلفات البيئية (إعادة تدوير وإطالة العمر).",
+    "Server للشبكة والتخزين المركزي | Mainframe لمئات/آلاف المستخدمين | Supercomputer الأسرع والأغلى.",
+    "كمبيوتر لغرض واحد جوه منتج أكبر (عربيات، أجهزة منزلية، روبوتات).",
+    "مكتب صغير أو عمل منزلي: أقل من 50 موظف أو عمل حر.",
+    "يحتاج workstation وبرامج هندسية أو ملتيميديا (مهندسين/علماء/مصممين).",
+    "الشغل من بره مقر الشركة والتواصل عبر الكمبيوتر.",
+    "CAM = التصنيع بالكمبيوتر. Telemedicine = مؤتمرات طبية حية عن بُعد."
   ],
   ch2: [
-    "Internet هي الشبكات. Web هي الصفحات اللي ماشية على الإنترنت.",
-    "تفضل شغالة حتى لو جزء من الشبكة اتعطل أو اتدمر.",
-    "رقم مميز لجهاز على الإنترنت.",
-    "العنوان الفريد لصفحة ويب.",
-    "المحرك يدور على موضوع. الدليل يرتب الصفحات في تصنيفات.",
-    "موقع تعاوني تقدر تضيف أو تعدل أو تمسح من المتصفح.",
-    "شركة لمستهلك، مستهلك لمستهلك، شركة لشركة.",
-    "مكالمة صوت على الإنترنت. اسمها كمان Internet telephony.",
-    "رفع وتنزيل ملفات بين الأجهزة.",
-    "أدب التعامل على الإنترنت."
+    "Internet هي الشبكات. Web هي صفحات الويب اللي شغالة على الإنترنت.",
+    "1) مشاركة العلماء للمعلومات؛ 2) استمرار العمل حتى لو جزء من الشبكة اتدمر.",
+    "لا. الـ Broadband هو الإنترنت السريع (Cable, DSL, FTTP, Wi-Fi...).",
+    "ISP إنترنت محلي/قومي | OSP فيه مزايا للأعضاء | WISP إنترنت لاسلكي.",
+    "IP رقم الجهاز | Domain Name النسخة النصية | URL عنوان صفحة الويب.",
+    "Web server كمبيوتر بيبعت الصفحات | Web site مجموعة صفحات | Web app موقع بتستخدم منه برنامج أونلاين.",
+    "وصلة مدمجة تنقلك لصفحة ويب تانية أو جزء من صفحة.",
+    "محرك البحث يدور على موضوع. الدليل يصنف الصفحات في فئات.",
+    "موقع تعاوني يتيح للمستخدمين الإضافة والتعديل والحذف من المتصفح.",
+    "نقل مستمر للبيانات يخليك تشغل الملف وهو بيتحمل.",
+    "1) تخطيط ← 2) تحليل وتصميم ← 3) إنشاء ← 4) نشر ← 5) صيانة.",
+    "B2C شركة لمستهلك | C2C مستهلك لمستهلك | B2B شركة لشركة (الأكبر حجماً).",
+    "VoIP مكالمات صوت على الإنترنت. FTP رفع وتنزيل ملفات.",
+    "Netiquette أدب التعامل على النت. Flames رسائل مهينة أو عدوانية."
   ],
   ch3: [
-    "برامج تخلي المستخدم أنتج أو تساعده في مهام شخصية.",
-    "Shareware تجربة وبعدين دفع. Freeware مجاني وعليه حقوق. Public-domain من غير حقوق.",
-    "Edit يغير المحتوى. Format يغير الشكل.",
-    "صفوف وأعمدة الجدول الحسابي مع بعض.",
-    "طلب بيانات معينة من قاعدة البيانات.",
-    "برامج منفصلة متباعة مع بعض كوحدة.",
-    "موقع يخليك تستخدم برنامج من أي جهاز متصل.",
-    "التعليم بيتقدم في مكان والتعلم بيحصل في أماكن تانية."
+    "برامج تساعد المستخدم على زيادة الإنتاجية أو إنجاز مهام شخصية.",
+    "يعمل كواجهة (interface) بين المستخدم وبرامج التطبيقات والهاردوير.",
+    "الأعمال؛ الجرافيكس والوسائط؛ المنزل والشخصي والتعليم؛ الاتصالات.",
+    "Shareware تجربة ثم دفع | Freeware مجاني وعليه حقوق | Public-domain مجاني بدون حقوق.",
+    "Packaged جاهز | Custom متفصل لشركة | Open source كوده مفتوح للتعديل والتوزيع.",
+    "Create إدخال محتوى | Edit تعديل المحتوى | Format تغيير الشكل (الخط والحجم).",
+    "صفوف وأعمدة الجدول الحسابي معاً.",
+    "مجموعة برامج منفصلة متباعة معاً كوحدة واحدة.",
+    "تقويم مواعيد ودفتر عناوين ومفكرة.",
+    "التصميم بمساعدة الحاسب (للمهندسين والمعماريين).",
+    "النسخة الإلكترونية من دليل المستخدم.",
+    "تقديم التعليم في مكان بينما يحدث التعلم في أماكن أخرى."
   ],
   ch4: [
-    "اللوحة الرئيسية في الـ system unit.",
-    "Control unit بيوجه العمليات. ALU بيعمل الحساب والمقارنة.",
-    "Fetch, decode, execute, store.",
-    "Bit يا 0 يا 1. Byte = 8 bits وغالبًا حرف.",
-    "أشهر نظام ترميز لتمثيل البيانات.",
-    "Volatile تضيع من غير كهربا. Nonvolatile تفضل.",
-    "تخزن الأوامر والداتا المستخدمة كتير عشان تسرع الجهاز.",
-    "Port مكان التوصيل. Connector يربط الكابل بالبورت.",
-    "يحول كهربا الحيطة AC لكهربا DC يحتاجها الجهاز.",
-    "اقفل الجهاز وافصله وافصل الكابلات من المنافذ."
+    "اللوحة الدائرية الرئيسية في وحدة النظام ورقائقها فيها دوائر متكاملة.",
+    "CU يوجه وينسق العمليات. ALU ينفذ الحساب والمقارنة والمنطق.",
+    "1) Fetch جلب ← 2) Decode ترجمة لإشارات ← 3) Execute تنفيذ ← 4) Store حفظ النتيجة.",
+    "سرعة الساعة بالـ GHz. زمن الوصول للذاكرة بالنانو ثانية (ns).",
+    "32 bit (البايت = 8 بت).",
+    "أشهر نظام ترميز لتمثيل الحروف على الكمبيوتر.",
+    "Volatile تفقد محتواها عند فصل الكهربا (RAM). Nonvolatile تحتفظ بها (ROM, Flash, CMOS).",
+    "SRAM سريعة وغالية ومتطايرة (Cache) | DRAM أرخص ومتطايرة (RAM) | MRAM مغناطيسية وغير متطايرة.",
+    "ذاكرة سريعة تخزن الأوامر والداتا المستخدمة بكثرة لتسريع المعالجة.",
+    "رقائق ROM مكتوب عليها بيانات وأوامر دائمة.",
+    "زمن وصول الذاكرة أسرع بكتير من أجهزة التخزين (نانو ثانية مقابل مللي ثانية).",
+    "Port نقطة توصيل الطرف بالجهاز. Connector يربط الكابل بالبورت.",
+    "USB حتى 127 جهاز. Bluetooth موجات راديو. MIDI لآلات الموسيقى.",
+    "يحول كهربا الحيطة AC إلى كهربا DC."
   ],
   ch5: [
-    "أي data وأوامر بتدخل ذاكرة الكمبيوتر.",
-    "Data اتعلجت وبقت في شكل مفيد.",
-    "الماوس.",
-    "الماسح scanner.",
-    "المايك microphone.",
-    "OCR يقرا حروف. OMR يقرا علامات زي الدواير المتملية.",
-    "موجات راديو بتتواصل مع تاج على حاجة.",
-    "dpi يعني dots per inch.",
-    "Impact بتضرب شريط حبر. Nonimpact مش بتضرب الورق.",
-    "جهاز متعدد الوظائف: طباعة ومسح ونسخ وأحيانًا فاكس."
+    "Input بيانات وأوامر تدخل الذاكرة. Output بيانات معالجة ومفيدة.",
+    "Graphics tablet لوحة بلاستيكية مسطحة للمهندسين والرسامين. Stylus هو القلم.",
+    "Mouse, Trackball, Touchpad, Pointing stick.",
+    "كاميرا فيديو رقمية تلتقط فيديو وصور وتدعم الرسائل والمكالمات الحية.",
+    "Scanner للورق. Microphone للصوت.",
+    "OCR حروف | OMR علامات يدوية | MICR حبر ممغنط لشيكات البنوك.",
+    "RFID موجات راديو. Bar code أشعة ليزر.",
+    "التحقق من الهوية بسمة شخصية (بصمة، وجه، عين، صوت، توقيع).",
+    "Resolution, response time, brightness, dot pitch, contrast ratio.",
+    "dpi (نقطة لكل بوصة) — الأعلى يعني جودة أعلى.",
+    "Impact تضرب شريط حبر (dot-matrix, line) | Nonimpact لا تضرب الورق (ink-jet, laser, thermal).",
+    "تقنية للطباعة مباشرة من الكاميرا الرقمية للطابعة.",
+    "Headphones خارج الأذن. Earbuds داخل قناة الأذن.",
+    "سبورة لمس تعرض شاشة الكمبيوتر | جهاز متعدد الوظائف (طباعة ومسح ونسخ)."
   ],
   ch6: [
-    "القراءة تنقل من التخزين للذاكرة. الكتابة تنقل من الذاكرة للتخزين.",
-    "لما رأس القراءة/الكتابة تلمس سطح الطبق.",
-    "مجموعة هاردات متكاملة، اتنين أو أكتر.",
-    "وصول ونقل أسرع، حرارة وطاقة أقل، عمر أطول، من غير أجزاء متحركة.",
-    "خدمة إنترنت بتوفر تخزين للمستخدمين.",
-    "CD-R يتكتب ومش بيتمسح. CD-RW يتمسح.",
+    "Reading من التخزين للذاكرة. Writing (الحفظ) من الذاكرة للتخزين.",
+    "أيوه (صح في امتحان 2025) — الهارد وسط مغناطيسي للقراءة والكتابة.",
+    "Longitudinal أفقي. Perpendicular رأسي.",
+    "Head crash لمس الرأس للطبق. المسافة الطبيعية ~3 أجزاء من المليون من البوصة.",
+    "RAID هاردين أو أكتر مع بعض | NAS سيرفر شبكي للتخزين فقط.",
+    "SATA, EIDE, SCSI, SAS (لكن UMD مش نوع disk controller!).",
+    "وصول أسرع، نقل أسرع، حرارة وطاقة أقل، عمر أطول (بدون أجزاء متحركة).",
+    "خدمة نت للتخزين: وصول من أي جهاز، نسخ خارجي، مشاركة ملفات، تخزين ملفات كبيرة.",
+    "Amazon EC2 و Amazon S3.",
+    "CD-ROM قراءة فقط | CD-R كتابة بدون مسح | CD-RW كتابة ومسح.",
     "Tape drive.",
-    "السمارت كارد بتخزن على معالج جوه الكارت.",
-    "Microfilm.",
-    "أيوه. بيحتفظ بالداتا بعد فصل الكهربا."
+    "Smart card تخزن على معالج دقيق مدمج؛ Magnetic stripe تخزن مغناطيسياً.",
+    "Microfilm (والميكروفيش)."
   ],
   ch7: [
-    "Operating systems وutility programs.",
-    "Cold boot تشغيل من فصل. Warm boot ريستارت من النظام.",
-    "Sleep يحفظ في RAM. Hibernate يحفظ على الهارد ويقفل.",
-    "جزء من التخزين بيتستخدم كـ RAM إضافية، وأبطأ من RAM.",
-    "مجموعة حروف سرية مربوطة باسم المستخدم.",
-    "يعيد ترتيب الملفات والمساحة الفاضية عشان الوصول يبقى أسرع.",
-    "Virus يأذي. Worm ينسخ نفسه. Trojan يستخبى كبرنامج سليم.",
-    "النظام يضبط الأجهزة الجديدة لوحده أول ما تتركب.",
-    "نظام تشغيل مفتوح المصدر شبيه بـ UNIX.",
-    "يمنع ظهور إعلانات الـ pop-up."
+    "برامج نظام لمهام الصيانة: File manager, Disk defragmenter, Antivirus, Backup, Disk cleanup.",
+    "من الهارد ديسك إلى الذاكرة (RAM) — أبداً مش العكس!",
+    "Cold boot من فصل كامل. Warm boot ريستارت من النظام.",
+    "Sleep يحفظ في RAM (طاقة قليلة). Hibernate يحفظ على الهارد ويفصل الكهربا.",
+    "برنامج واحد في الواجهة (foreground) والباقي في الخلفية (background).",
+    "يزوّد سرعة المعالجة باستخدام معالجين أو أكتر.",
+    "أبطأ من RAM لأنها تستخدم جزء من التخزين كـ RAM إضافية.",
+    "Performance monitor برنامج مراقبة موارد | Network administrator شخص يدير الشبكة.",
+    "نظام التشغيل يضبط الأجهزة الجديدة تلقائياً أول ما تركبها.",
+    "Stand-alone و Server و Embedded (Wireless مش نوع OS!).",
+    "منتصف الثمانينات (1985). Linux مفتوح المصدر شبيه بـ UNIX.",
+    "إعادة ترتيب الملفات والمساحة الفارغة لتسريع الوصول. التجزئة بتبطّأ الجهاز كله.",
+    "Virus يضر | Worm ينسخ نفسه باستمرار | Trojan يختبئ في برنامج شكله سليم.",
+    "Password حروف سرية مرتبطة باسم المستخدم | Pop-up blocker يمنع النوافذ المنبثقة."
   ],
   ch9: [
-    "مجموعة بيانات منظمة للوصول والاسترجاع والاستخدام.",
-    "دخل زبالة يطلع زبالة. جودة الناتج تعتمد على جودة المدخل.",
-    "Character, field, record, file.",
-    "حقل بيميز كل سجل بشكل فريد.",
-    "أقصى عدد حروف الحقل يقدر يشيله.",
-    "تكرار البيانات وعزلها.",
-    "بيانات عن كل ملف وكل حقل في القاعدة.",
-    "لغة استعلام لإدارة وتحديث واسترجاع بيانات علائقية.",
-    "المحلل يصمم الهيكل والصلاحيات. المدير يدير الأمن والقاموس والأداء والاسترجاع.",
-    "رابط جوه بيانات قاعدة البيانات."
+    "Database بيانات منظمة | DBMS برنامج إدارة القاعدة وإنشاء النماذج والتقارير.",
+    "Data integrity جودة البيانات | GIGO دخل غلط يطلع غلط.",
+    "Character ← Field ← Record ← Data File ← Database.",
+    "أقصى عدد حروف يمكن للحقل استيعابه (Maximum مش minimum!).",
+    "Record = صف (Row). Field = عمود (Column).",
+    "حقل يميز كل سجل بشكل فريد في الجدول.",
+    "1) Backup (نسخة)، 2) Log (سجل)، 3) Recovery utility (أداة استرجاع)، 4) Continuous backup.",
+    "Alphabetic/numeric، Range، Consistency، Completeness، Check digit.",
+    "File processing ملفات منفصلة وتكرار وعزل | Database بيانات مشتركة وتعديل في مكان واحد.",
+    "يحتوي بيانات عن كل ملف وكل حقل في قاعدة البيانات (metadata).",
+    "Query طلب بيانات محددة | SQL = Structured Query Language.",
+    "Relationship رابط جوه البيانات | Data warehouse قاعدة ضخمة لتحليل المعاملات التاريخية والحالية.",
+    "على database server.",
+    "DA يصمم الحقول والعلاقات والصلاحيات | DBA يدير القاموس والأمن والأداء والنسخ الاحتياطي."
   ],
   ch11: [
-    "Hardware وsoftware وdata وpeople وprocedures بتنتج معلومات جيدة.",
-    "Operational, schedule, technical, economic.",
-    "Planning.",
-    "Unit يختبر برنامج واحد. Integration يختبر التطبيق مع تطبيقات تانية.",
-    "Compiler يترجم البرنامج كله الأول. Interpreter يترجم جملة جملة.",
-    "إعادة استخدام وتعديل objects موجودة.",
-    "لغة جيل رابع nonprocedural.",
-    "HTML markup. JavaScript لغة scripting.",
-    "Sequence, selection, repetition.",
-    "أدوات هندسة برمجيات تساعد أنشطة الـ SDLC."
-  ]
-};
-
-window.QUIZ_AR = {
-  ch1: [
-    "الكمبيوتر بياخد data خام ويطلع information مفيدة.",
-    "الفلاشة بتخزن للمستقبل. RAM ذاكرة مش تخزين.",
-    "السوبر كمبيوتر بيعمل أثقل الحسابات.",
-    "الـ embedded computer جزء من منتج أكبر.",
-    "CAM يعني التصنيع بمساعدة الكمبيوتر."
-  ],
-  ch2: [
-    "HTTP هو بروتوكول نقل صفحات الويب.",
-    "الـ links هي اللي بتخليك تتنقل من صفحة لصفحة.",
-    "معاملات الشركات لبعض B2B هي الأكبر حجمًا.",
-    "الـ message board بيشتغل من المتصفح.",
-    "Dial-up النوع الأقدم والأبطأ."
-  ],
-  ch3: [
-    "Custom software معمول مخصوص.",
-    "Formatting بيغير الشكل.",
-    "الصفوف records. الأعمدة fields.",
-    "Public-domain مالوش قيود copyright.",
-    "بيتستخدم من المتصفح على أجهزة متصلة."
-  ],
-  ch4: [
-    "الـ ALU بيعمل الحساب والمقارنة والمنطق.",
-    "4 × 8 = 32.",
-    "RAM بتضيع محتوياتها لما الكهربا تفصل.",
-    "GB حوالي مليار بايت. TB حوالي تريليون.",
-    "Decoding بيترجم الأمر لإشارات الجهاز يقدر ينفذها."
-  ],
-  ch5: [
-    "الماسح بيعمل ملف رقمي من مستند ورقي.",
-    "المايك هو جهاز إدخال الصوت.",
-    "dpi بتقيس دقة الطباعة.",
-    "الشاشة جهاز إخراج.",
-    "البنوك بتستخدم MICR في الشيكات."
-  ],
-  ch6: [
-    "الحفظ بيكتب من الذاكرة على وسط التخزين.",
-    "RAID بيجمع أكتر من قرص.",
-    "الهارد بيخزن بجسيمات مغناطيسية.",
-    "الجهاز اسمه tape drive.",
-    "RAM ذاكرة متطايرة مش تخزين طويل المدى."
-  ],
-  ch7: [
-    "Linux نظام تشغيل. الباقي تطبيقات.",
-    "Virtual memory بتستخدم التخزين، والتخزين أبطأ من RAM.",
-    "Pop-up blocker أداة فلترة.",
-    "Windows 1.0 ظهرت سنة 1985.",
-    "Wireless طريقة اتصال مش نوع OS."
-  ],
-  ch9: [
-    "القواعد العلائقية بتستخدم جداول.",
-    "Data dictionary بيخزن الـ metadata.",
-    "الـ relationships بتربط عناصر البيانات.",
-    "التكرار بيزود التعارض والأخطاء.",
-    "الـ queries بتسترجع بيانات معينة."
-  ],
-  ch11: [
-    "Planning بتيجي الأول لما اللجنة تراجع الطلب.",
-    "Selection بتستخدم if-then-else أو case.",
-    "HTML لغة markup.",
-    "إعادة الاستخدام أشهر ميزة لـ OOP في الفاينال.",
-    "CASE بيدعم أنشطة تطوير النظام."
+    "مجموعة من الهاردوير والسوفتوير والبيانات والأشخاص والإجراءات لإنتاج معلومات جيدة.",
+    "1) Planning ← 2) Analysis ← 3) Design ← 4) Implementation ← 5) Operation, Support & Security.",
+    "Planning (أول مرحلة: مراجعة الطلبات وتحديد الأولويات وتخصيص الموارد وتكوين الفريق).",
+    "Operational, Schedule, Technical, Economic.",
+    "كلاهما لتخطيط وجدولة الوقت؛ Gantt أعمدة أفقية و PERT مخطط شبكي بالاعتماديات.",
+    "المستخدمين يقدروا يشتغلوا على النظام قبل ما يكتمل (نموذج تجريبي).",
+    "أدوات هندسة برمجيات تدعم نشاط أو أكتر من أنشطة تطوير النظم (SDLC).",
+    "Unit برنامج واحد | Systems برامج التطبيق مع بعض | Integration مع تطبيقات تانية | Acceptance بيانات حقيقية.",
+    "Direct تاريخ محدد | Parallel مع بعض فترة | Phased على مراحل | Pilot موقع واحد أولاً.",
+    "Compiler يترجم البرنامج كله الأول وأسرع | Interpreter سطر بسطر.",
+    "Machine language (1GL ثنائي). الـ Assembly تتحول لـ Machine language.",
+    "إعادة استخدام وتعديل الكائنات الموجودة (C++ توسّع C بالكائنات).",
+    "HTML لغة تنسيق/markup (مش scripting!). لغات scripting: JavaScript, Perl, PHP, Rexx, Tcl, VBScript.",
+    "Sequence (ترتيب)، Selection (شرط: if-then-else/case)، Repetition (تكرار)."
   ]
 };
 
 window.GLOSSARY_AR = {
-  "ALU": "وحدة الحساب والمنطق. بتعمل الحساب والمقارنة والعمليات المنطقية.",
-  "Application software": "برامج بتساعد المستخدم يعمل مهام محددة.",
-  "ASCII": "نظام ترميز شائع بيمثل الحروف على شكل bits.",
-  "Bit / byte": "الـ bit يا 0 يا 1. الـ byte = 8 bits.",
-  "Booting": "تشغيل الكمبيوتر أو إعادة تشغيله.",
-  "Cache": "ذاكرة سريعة بتخزن الأوامر والداتا المستخدمة كتير.",
-  "Cloud storage": "خدمة إنترنت بتخزن الملفات برة الجهاز.",
-  "Control unit": "جزء المعالج اللي بيوجه وينسق العمليات.",
-  "Database": "مجموعة بيانات منظمة تقدر توصلها وتسترجعها وتستخدمها.",
-  "DBMS": "برنامج إدارة قواعد البيانات.",
-  "Domain name": "النسخة الكلامية من عنوان IP.",
-  "Field / record": "Field فئة بيانات واحدة. Record مجموعة fields مرتبطة.",
-  "Firewall": "أداة بتمنع الدخول غير المصرح.",
-  "GUI": "واجهة رسومية فيها قوائم وصور.",
-  "HTTP": "البروتوكول اللي بيحدد نقل صفحات الويب.",
-  "IP address": "رقم مميز لجهاز على الإنترنت.",
-  "Machine cycle": "Fetch, decode, execute, store.",
-  "Motherboard": "اللوحة الرئيسية في الـ system unit.",
-  "Operating system": "برنامج نظام ينسق أنشطة الهاردوير والسوفتوير.",
-  "Primary key": "حقل بيميز كل سجل بشكل فريد.",
-  "RAM": "الذاكرة الرئيسية المتطايرة.",
-  "ROM": "ذاكرة غير متطايرة فيها أوامر دائمة، غالبًا firmware.",
-  "SDLC": "دورة حياة تطوير النظام.",
-  "SQL": "لغة استعلام للقواعد العلائقية. من لغات الجيل الرابع.",
-  "SSD": "قرص الحالة الصلبة اللي بيستخدم ذاكرة فلاش.",
-  "System software": "أنظمة التشغيل والبرامج المساعدة.",
-  "URL": "العنوان الفريد لصفحة ويب.",
-  "Virtual memory": "تخزين بيتستخدم كـ RAM زيادة. أبطأ من RAM.",
-  "VoIP": "اتصال صوتي عبر الإنترنت.",
-  "Web server": "جهاز بيبعت صفحات الويب المطلوبة."
+  "ALU": "وحدة الحساب والمنطق: تنفذ العمليات الحسابية والمقارنات والمنطق.",
+  "Application software": "برامج تساعد المستخدم على الإنتاجية وإنجاز المهام الشخصية.",
+  "ARPANET": "الشبكة اللي بدأ منها الإنترنت سنة 1969 لمشاركة العلماء واستمرار العمل عند الكوارث.",
+  "ASCII": "أشهر نظام ترميز لتمثيل الحروف كـ bits.",
+  "Backup / Restore": "Backup نسخة احتياطية للحماية؛ Restore يرجّع الملفات لأصلها.",
+  "Biometrics": "التحقق من الهوية بسمة شخصية (بصمة، وجه، عين، صوت).",
+  "Bit / Byte": "Bit أصغر وحدة (0 أو 1). Byte = 8 bits ويمثل حرف.",
+  "Booting": "تشغيل أو إعادة تشغيل الكمبيوتر؛ بيحمل الـ OS من الهارد إلى الذاكرة.",
+  "Cache memory": "ذاكرة سريعة تخزن الأوامر والبيانات المتكررة لتسريع المعالجة.",
+  "CASE tools": "أدوات برمجية تدعم أنشطة دورة تطوير النظم (SDLC).",
+  "Cloud storage": "خدمة إنترنت توفر مساحة تخزين للمستخدمين.",
+  "Compiler / Interpreter": "Compiler يترجم البرنامج كله الأول (أسرع). Interpreter سطر بسطر.",
+  "Control unit (CU)": "جزء المعالج اللي بيوجه وينسق أغلب العمليات.",
+  "DA / DBA": "DA يصمم الحقول والعلاقات والصلاحيات؛ DBA يدير القاموس والأمن والأداء والاسترجاع.",
+  "Data / Information": "Data عناصر خام؛ Information بيانات معالجة ومنظمة ومفيدة.",
+  "Data dictionary": "بيانات عن كل ملف وكل حقل في قاعدة البيانات.",
+  "Data warehouse": "قاعدة بيانات ضخمة لتحليل المعاملات التاريخية والحالية.",
+  "Database": "مجموعة بيانات منظمة للوصول والاسترجاع والاستخدام.",
+  "DBMS": "برنامج إدارة قواعد البيانات وإنشاء النماذج والتقارير.",
+  "Disk controller": "رقاقة ودوائر تتحكم في نقل البيانات بين القرص والنظام (SATA, EIDE, SCSI, SAS).",
+  "Disk defragmenter": "أداة تعيد ترتيب الملفات والمساحة الفارغة لتسريع الوصول.",
+  "Domain name": "النسخة النصية من عنوان IP.",
+  "Driver": "برنامج صغير يعرّف نظام التشغيل إزاي يتعامل مع جهاز معين.",
+  "Embedded computer": "كمبيوتر لغرض محدد يعمل كجزء من منتج أكبر.",
+  "Encryption": "تشفير البيانات وتحويلها لشكل غير مقروء لحمايتها.",
+  "Feasibility": "دراسة الجدوى: تشغيلية، زمنية، تقنية، اقتصادية.",
+  "Field / Record": "Field عمود (له اسم وحجم أقصى ونوع)؛ Record صف (مجموعة حقول مرتبطة).",
+  "Firmware": "رقائق ROM تحتوي تعليمات وبيانات مكتوبة بشكل دائم.",
+  "Gantt / PERT chart": "أدوات إدارة مشاريع لتخطيط وجدولة الوقت.",
+  "GIGO": "دخل غلط يطلع غلط — دقة المخرجات تعتمد على دقة المدخلات.",
+  "Graphics tablet": "لوحة بلاستيكية إلكترونية مسطحة للمهندسين والرسامين (مش Stylus!).",
+  "Green computing": "تقليل استهلاك الكهربا والمخلفات البيئية للكمبيوتر.",
+  "GUI": "واجهة رسومية بالقوائم والأيقونات والصور.",
+  "Head crash": "تلامس رأس القراءة/الكتابة مع سطح الطبق في الهارد.",
+  "HTML / XML": "HTML لغة تنسيق صفحات ويب (مش scripting)؛ XML تسمح بوسوم مخصصة.",
+  "HTTP": "بروتوكول نقل صفحات الويب على الإنترنت.",
+  "Information System (IS)": "هاردوير وسوفتوير وبيانات وأشخاص وإجراءات معاً لإنتاج معلومات جيدة.",
+  "IP address": "رقم فريد يميز كل جهاز متصل بالإنترنت.",
+  "Machine cycle": "4 خطوات في المعالج: Fetch ← Decode ← Execute ← Store.",
+  "MICR / OCR / OMR": "MICR حبر ممغنط للشيكات | OCR حروف | OMR علامات يدوية.",
+  "Motherboard": "اللوحة الرئيسية في وحدة النظام.",
+  "NAS / RAID": "NAS سيرفر للتخزين فقط | RAID دمج هاردين أو أكتر.",
+  "Operating system (OS)": "برنامج نظام ينسق أنشطة موارد الهاردوير.",
+  "Password": "مجموعة حروف سرية مرتبطة باسم المستخدم.",
+  "Performance monitor": "برنامج يقيم ويعرض تقارير عن موارد وأجهزة الكمبيوتر.",
+  "Plug and Play": "النظام يضبط الأجهزة الجديدة تلقائياً عند تركيبها.",
+  "Primary key": "حقل يميز كل سجل بشكل فريد في الجدول.",
+  "Prototype": "نموذج شغال مقترح للنظام يجربه المستخدمين قبل اكتماله.",
+  "Query / SQL": "Query طلب بيانات محددة | SQL لغة الاستعلام القياسية (4GL).",
+  "RAM / ROM": "RAM ذاكرة رئيسية متطايرة | ROM ذاكرة دائمة غير متطايرة.",
+  "Relationship": "رابط (اتصال) داخل بيانات قاعدة البيانات.",
+  "RFID": "موجات راديو (مش ليزر) للتواصل مع تاج على منتج.",
+  "SDLC": "دورة حياة تطوير النظم: تخطيط، تحليل، تصميم، تنفيذ، تشغيل ودعم وأمن.",
+  "Sleep / Hibernate": "Sleep يحفظ في RAM (طاقة قليلة) | Hibernate يحفظ على الهارد ويفصل الكهربا.",
+  "SSD": "تخزين ثانوي بذاكرة فلاش بدون أجزاء متحركة.",
+  "Streaming": "تشغيل الملف واستخدامه أثناء تحميله في تدفق مستمر.",
+  "System software": "أنظمة التشغيل والبرامج المساعدة — الواجهة بين المستخدم والتطبيقات والهاردوير.",
+  "URL": "العنوان الفريد لصفحة الويب.",
+  "Utility program": "برنامج نظام لمهام الصيانة (مش application software).",
+  "Validation": "مقارنة البيانات بقواعد للتحقق من صحتها.",
+  "Virtual memory": "جزء من التخزين يستخدم كـ RAM زيادة، وهو أبطأ من RAM.",
+  "VoIP": "التحدث صوتياً عبر الإنترنت.",
+  "Web server / site / app": "Server كمبيوتر يرسل الصفحات | Site مجموعة صفحات | Web app موقع بتشغل منه برنامج أونلاين."
 };
 
 window.EXAM_WHY_AR = {
-  midMcq: [
-    "4 × 8 = 32 bit.",
-    "الـ link بيربط الصفحات.",
-    "الـ ALU بيعمل الحساب والمنطق.",
-    "RAM بتضيع من غير كهربا.",
-    "الـ cache بتسرع الوصول للحاجات المستخدمة كتير.",
-    "Linux نظام تشغيل.",
-    "الماسح بيعمل ملف رقمي من الورق.",
-    "Binary أساسه 2.",
-    "المايك جهاز إدخال الصوت.",
-    "RAM ذاكرة. الماوس كمان مش تخزين. اللي الكورس عايزك تفتكره: RAM = memory."
-  ],
-  midTf: [
-    "ده تعريف application software.",
-    "الـ query بيطلب بيانات معينة.",
-    "الـ SSD بيحتفظ بالداتا بعد فصل الكهربا.",
-    "الـ CPU بيعالج. مش جهاز إخراج.",
-    "الشاشة جهاز إخراج."
-  ],
-  midEssay: [
-    "احفظ دورة الكتاب: fetch يجيب الأمر، decode يترجمه، execute ينفذه، store يحفظ النتيجة. متخلطهاش مع input-process-output-storage إلا لو السؤال طلب الدورة دي.",
-    "Web server جهاز بيبعت الصفحات. Web site مجموعة صفحات. Web application موقع تستخدم منه برنامج من أي جهاز متصل."
-  ],
-  finalTf: [
-    "هدف الـ multiprocessing زيادة السرعة باستخدام أكتر من معالج.",
-    "عادة برنامج واحد في الواجهة والباقي ممكن يشتغل في الخلفية.",
-    "التكرار بيزود التعارض والأخطاء.",
-    "الحقل ليه اسم وحجم ونوع بيانات.",
-    "Field size هو أقصى عدد حروف مش أقل عدد.",
-    "برامج الأنتي فيرس الحديثة بتتعامل مع أنواع مالوير كتير.",
-    "S3 تخزين سحابي. EC2 بنية سحابية وغالبًا بتتجمع مع خدمات المؤسسات.",
-    "الوصول من أي مكان سبب أساسي للسحابة.",
-    "Fetching بيجيب الأمر. Decoding بيترجمه.",
-    "Streaming بيشغل الميديا وهي بتوصل.",
-    "Serial غالبًا سلكي. Bluetooth بيستخدم موجات راديو.",
-    "الـ OS بيتنسخ من الهارد للـ RAM عند التشغيل.",
-    "الحفظ بيكتب من الذاكرة للتخزين.",
-    "الشغل ده بتاع الـ ALU.",
-    "الذاكرة المتطايرة بتضيع من غير كهربا.",
-    "مرحلة التخطيط بتكوّن فريق المشروع.",
-    "أول مرحلة هي التخطيط.",
-    "الـ prototype نموذج شغال.",
-    "القاعدة على سيرفر وبتتوصل من الويب.",
-    "الـ record صف. الـ field عمود.",
-    "في قاعدة البيانات التعديل بيحصل في مكان مشترك واحد.",
-    "التشفير بيحمي البيانات بتحويلها لشكل مش مقروء.",
-    "C++ وسّعت C بخصائص الكائنات.",
-    "البرامج المترجمة عادة أسرع.",
-    "الجهاز بينفذ machine language. الـ assembly بتتحول لها.",
-    "Integration testing بيتأكد إن التطبيق شغال مع تطبيقات تانية.",
-    "Network administrator شخص. Performance monitor برنامج.",
-    "Virtual memory بتستخدم تخزين أبطأ.",
-    "الرأس بتطير قريب جدًا من الطبق، أقرب بكتير من عُشر بوصة.",
-    "قراءة الذاكرة أسرع من قراءة التخزين."
-  ],
-  finalMcq: [
-    "الـ relationship بيربط البيانات.",
-    "Relational = جداول.",
-    "الـ cache بتخزن الحاجات المتكررة.",
-    "الـ query بيطلب بيانات معينة.",
-    "Data dictionary = metadata.",
-    "ده تعريف قاعدة البيانات.",
-    "Pop-up blocker.",
-    "Defragmenting بيعيد ترتيب الملفات والمساحة.",
-    "نص التمانينات.",
-    "Firmware برنامج دائم.",
-    "dpi.",
-    "Voice over IP.",
-    "Selection بتختار مسار.",
-    "UMD مش من أنواع الـ disk controller في الكورس.",
-    "Disk controller.",
-    "RAID.",
-    "Backup.",
-    "الهارد بيخزن بجسيمات مغناطيسية.",
-    "HTML markup.",
-    "إعادة استخدام objects.",
-    "أدوات CASE.",
-    "SQL.",
-    "Wireless مش نوع OS.",
-    "GUI.",
-    "Microfilm للأرشفة.",
-    "Tape drive.",
-    "Password.",
-    "Performance monitor.",
-    "Plug and Play.",
-    "Cloud storage."
-  ]
+  final25: {
+    tf: [
+      "غلط — ده تعريف Direct conversion. أما Parallel فبيشغل القديم والجديد مع بعض فترة.",
+      "صح — معظم الـ DBMSs بتحدد صلاحيات وصول مختلفة لكل حقل.",
+      "غلط — الـ Utility programs تعتبر System software مش Application software.",
+      "غلط — زمن وصول الذاكرة (RAM) أسرع بكتير من أجهزة التخزين.",
+      "صح — الطلاب بيستخدموا البرامج للتعلم وحل الواجبات (شابتر 1).",
+      "صح — الـ RAM تقدر تشيل أكتر من برنامج في نفس الوقت لو مساحتها كافية.",
+      "غلط — العكس! الـ OS بيتحمّل من الهارد ديسك إلى الذاكرة.",
+      "غلط — ده تعريف Graphics tablet مش Stylus.",
+      "صح — تقدر تقرا وتكتب على الهارد ديسك أي عدد من المرات.",
+      "صح — التجزئة (Fragmentation) بتبطّأ الوصول للقرص وأداء الكمبيوتر كله.",
+      "صح — صيانة قاعدة البيانات مهمة مستمرة تُقاس ضد أهداف الشركة.",
+      "غلط — Fetching بيجيب الأمر؛ Decoding هو اللي بيترجمه لإشارات.",
+      "صح — ده التعريف الدقيق لـ System software."
+    ],
+    mcq: [
+      "SDLC هي دورة حياة تطوير النظم المقسمة لمراحل.",
+      "Implementation مرحلة من الـ 5 مراحل للـ SDLC (لاحظ إن علامة القلم في الورقة المسحوبة كانت غلط!).",
+      "Performance monitor هو البرنامج اللي بيقيم ويعرض معلومات الموارد (مش OS!).",
+      "DBMS هو برنامج إنشاء وإدارة قاعدة البيانات والنماذج والتقارير.",
+      "Cloud storage خدمة إنترنت للتخزين.",
+      "Motherboard اللوحة الرئيسية في الـ system unit.",
+      "Web application موقع يخليك تتفاعل مع برنامج من أي جهاز متصل بالنت.",
+      "ROM رقائق ذاكرة بتخزن بيانات وتعليمات دائمة.",
+      "Business software بيساعد في أنشطة الأعمال وإدارة المشاريع والتوثيق.",
+      "Webcam كاميرا فيديو رقمية للصور والفيديو والرسائل الحية.",
+      "Information System (IS) = هاردوير + سوفتوير + بيانات + أشخاص + إجراءات.",
+      "SQL = Structured Query Language.",
+      "IP address هو الرقم الفريد لكل جهاز على الإنترنت."
+    ],
+    essays: [
+      "Primary key حقل يميز كل سجل. 3 طرق استرجاع: Backup (نسخة)، Log (سجل التعديلات)، Recovery utility (يستخدم الـ log/backup)، وكمان Continuous backup.",
+      "Cloud storage خدمة نت للتخزين. 3 أسباب: وصول من أي جهاز، نسخ احتياطي خارجي (offsite backup)، مشاركة الملفات مع غيرك.",
+      "Utility program برنامج نظام لمهام الصيانة. أمثلة: File manager، Disk defragmenter، Antivirus، Backup utility.",
+      "Compiler يترجم البرنامج كله الأول (أسرع). Interpreter يترجم وينفذ سطر بسطر."
+    ]
+  },
+  final24: {
+    tf: [
+      "غلط — هدف الـ multiprocessing زيادة السرعة باستخدام أكتر من معالج.",
+      "غلط — برنامج واحد في الواجهة (foreground) والباقي في الخلفية.",
+      "غلط — التكرار بيزود التعارض والأخطاء مش بيقللها.",
+      "صح — الحقل له اسم وحجم ونوع بيانات.",
+      "غلط — Field size هو أقصى عدد حروف (Maximum) مش أقل عدد.",
+      "صح — برامج الأنتي فيرس الحديثة تحمي من worms و Trojans كمان.",
+      "صح — Amazon EC2 و S3 مذكورين في السلايد كأمثلة تخزين سحابي للمؤسسات.",
+      "صح — الوصول من أي مكان سبب أساسي للتخزين السحابي.",
+      "غلط — Fetching بيجيب الأمر؛ Decoding هو اللي بيترجمه.",
+      "صح — Streaming بيشغل الميديا وهي بتتحمل.",
+      "غلط — Serial سلكي؛ Bluetooth هو اللي بيستخدم موجات راديو.",
+      "صح — الـ OS بيتنسخ من الهارد للـ RAM عند التشغيل.",
+      "غلط — الحفظ بينقل من الذاكرة للتخزين مش العكس.",
+      "غلط — الحساب والمقارنة شغل الـ ALU مش Control Unit.",
+      "غلط — الذاكرة المتطايرة بتفقد محتواها لما الكهربا تفصل.",
+      "صح — مرحلة التخطيط بتكوّن فريق المشروع.",
+      "غلط — أول مرحلة هي Planning مش Implementation.",
+      "صح — ميزة الـ prototype إن المستخدمين يجربوا النظام قبل اكتماله.",
+      "صح — قاعدة البيانات على الويب بتبقى على database server.",
+      "غلط — الـ record هو صف (Row)، العمود هو field.",
+      "غلط — في قاعدة البيانات التعديل بيحصل في مكان واحد مش كل الملفات.",
+      "صح — التشفير بيحول البيانات لشكل غير مقروء.",
+      "صح — C++ فيها عناصر C بالإضافة لخصائص الكائنات.",
+      "غلط — البرامج المترجمة (compiled) أسرع من الـ interpreted.",
+      "غلط — الكمبيوتر بينفذ machine language مباشرة؛ الـ assembly بتتحول لها.",
+      "صح — Integration test يتأكد إن التطبيق شغال مع تطبيقات تانية.",
+      "غلط — Network administrator شخص؛ Performance monitor برنامج.",
+      "غلط — Virtual memory أبطأ من RAM لأنها تستخدم التخزين.",
+      "غلط — المسافة حوالي 3 أجزاء من المليون من البوصة (أصغر بكتير من 1/10).",
+      "غلط — قراءة الذاكرة أسرع بكتير من قراءة التخزين."
+    ],
+    mcq: [
+      "Relationship رابط جوه البيانات.",
+      "Relational = جداول صفوف وأعمدة.",
+      "Cache بتسرع المعالجة.",
+      "Query طلب بيانات معينة.",
+      "Data dictionary فيه بيانات عن الملفات والحقول.",
+      "ده تعريف Database.",
+      "Pop-up blocker يمنع النوافذ المنبثقة.",
+      "Defragment يعني إعادة ترتيب (reorganize).",
+      "أول ويندوز في منتصف الثمانينات.",
+      "Firmware برنامج دائم على ROM.",
+      "دقة الطابعة بالـ dots per inch (dpi).",
+      "VoIP للمكالمات الصوتية عبر الإنترنت.",
+      "Selection يختار الإجراء حسب شرط.",
+      "UMD مش نوع disk controller.",
+      "Disk controller بيتحكم في نقل البيانات من وإلى القرص.",
+      "RAID هاردين أو أكتر متجمعين.",
+      "Backup نسخة احتياطية.",
+      "Hard disk وسط مغناطيسي.",
+      "HTML لغة تنسيق مش scripting.",
+      "أهم ميزة لـ OOP إعادة استخدام وتعديل الـ objects.",
+      "أدوات CASE تدعم أنشطة الـ SDLC.",
+      "SQL لغة الاستعلام.",
+      "Wireless مش نوع OS.",
+      "GUI واجهة بالقوائم والصور.",
+      "Microfilm أطول عمر افتراضي.",
+      "Tape drive بيقرا ويكتب على الشريط.",
+      "Password حروف سرية مرتبطة باسم المستخدم.",
+      "Performance monitor برنامج تقارير الموارد.",
+      "Plug and Play يضبط الأجهزة الجديدة تلقائياً.",
+      "Cloud storage بدل التخزين المحلي."
+    ],
+    essays: []
+  },
+  midterm: {
+    mcq: [
+      "4 × 8 = 32 bit.",
+      "الـ link بيربط الصفحات.",
+      "الـ ALU بيعمل الحساب والمنطق.",
+      "RAM متطايرة وبتضيع من غير كهربا.",
+      "الـ cache بتقلل وقت الوصول للبيانات المتكررة.",
+      "Linux نظام تشغيل والباقي تطبيقات.",
+      "الماسح (Scanner) بيحول الورق لملف رقمي.",
+      "Binary أساسه 2 (0 و 1).",
+      "المايك (Microphone) لإدخال الصوت.",
+      "RAM ذاكرة مش تخزين (وكمان الماوس مش تخزين؛ ركز إن RAM = memory)."
+    ],
+    tf: [
+      "صح — ده تعريف application software.",
+      "صح — الـ query بيدور على بيانات معينة.",
+      "صح — الـ SSD تخزين ثانوي غير متطاير.",
+      "غلط — الـ CPU وحدة معالجة مش إخراج.",
+      "غلط — الشاشة جهاز إخراج مش إدخال."
+    ],
+    essays: [
+      "في مفتاح الميدترم: Fetch إدخال 1+2 ← Decode تحويل لثنائي في CU ← Execute الجمع في ALU ← Store حفظ وعرض 3. واحفظ دورة الكتاب للفاينال: Fetch ← Decode ← Execute ← Store.",
+      "Web server كمبيوتر يبعت الصفحات | Web site مجموعة صفحات | Web application موقع تستخدم منه برنامج أونلاين."
+    ]
+  },
+  mock: {
+    mcq: [
+      "RFID بيستخدم موجات راديو للتواصل مع تاج.",
+      "Ink-jet بترش نقط حبر سائلة صغيرة.",
+      "Reading بينقل من التخزين إلى الذاكرة.",
+      "Head crash لما رأس القراءة تلمس الطبق.",
+      "Hibernate بيحفظ على الهارد ويفصل الكهربا.",
+      "Disk defragmenter يعيد ترتيب الملفات والمساحة الفارغة.",
+      "Primary key يميز كل سجل بشكل فريد.",
+      "Database approach بيقلل التكرار ويشارك البيانات.",
+      "Parallel conversion بيشغل النظامين مع بعض فترة.",
+      "Repetition بيكرر الأوامر طالما الشرط متحقق."
+    ],
+    tf: [
+      "غلط — الماوس ممكن يكون سلكي أو لاسلكي.",
+      "صح — السبورة التفاعلية بتعرض شاشة الكمبيوتر وحساسة للمس.",
+      "صح — الـ SSD أسرع وأبرد لأنه بدون أجزاء متحركة.",
+      "صح — CD-R يتكتب عليه بس ميتمسحش (CD-RW بيتمسح).",
+      "صح — Plug and Play بيضبط الأجهزة الجديدة تلقائياً.",
+      "غلط — ده تعريف Trojan horse مش Worm.",
+      "صح — Validation بيقارن البيانات بقواعد للتأكد من صحتها.",
+      "صح — Data warehouse لتحليل المعاملات التاريخية والحالية.",
+      "صح — Acceptance test بيجرب النظام ببيانات حقيقية.",
+      "صح — Compiler يترجم البرنامج كله الأول قبل التنفيذ."
+    ],
+    essays: [
+      "Impact تضرب شريط حبر (dot-matrix, line) | Nonimpact لا تضرب الورق (ink-jet, laser, thermal).",
+      "وصول أسرع، نقل أسرع، حرارة وطاقة أقل، عمر أطول (بدون أجزاء متحركة).",
+      "Sleep يحفظ في RAM وطاقة قليلة | Hibernate يحفظ على الهارد ويفصل الكهربا.",
+      "File processing ملفات معزولة وتكرار عالي | Database بيانات مشتركة وتكرار أقل.",
+      "Compiler يترجم البرنامج كله الأول (أسرع) | Interpreter سطر بسطر."
+    ]
+  }
 };
