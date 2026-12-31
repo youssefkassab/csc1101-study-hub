@@ -68,7 +68,9 @@ function defaultState() {
   return { xp: 0, streak: 0, lastDay: "", done: {}, theme: "dark", badges: [], lang: "en", mistakes: [], knownWeird: {} };
 }
 function save() {
-  localStorage.setItem(STORE_KEY, JSON.stringify(state));
+  try {
+    localStorage.setItem(STORE_KEY, JSON.stringify(state));
+  } catch {}
   paintStats();
 }
 function today() {
@@ -1489,6 +1491,34 @@ document.getElementById("menuToggle").onclick = () => document.getElementById("s
 document.getElementById("searchInput").addEventListener("input", () => {
   render();
 });
+
+// Register PWA Service Worker + Install prompt for offline phone access
+if (typeof navigator !== "undefined" && "serviceWorker" in navigator && typeof location !== "undefined" && location.protocol && location.protocol.startsWith("http")) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").then(() => {
+      const el = document.getElementById("offlineStatus");
+      if (el) el.textContent = "Offline Ready ✓";
+    }).catch(() => {});
+  });
+}
+let deferredInstallPrompt = null;
+if (typeof window !== "undefined" && window.addEventListener) {
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferredInstallPrompt = e;
+    const btn = document.getElementById("installBtn");
+    if (btn) {
+      btn.style.display = "inline-block";
+      btn.onclick = async () => {
+        if (!deferredInstallPrompt) return;
+        deferredInstallPrompt.prompt();
+        await deferredInstallPrompt.userChoice;
+        deferredInstallPrompt = null;
+        btn.style.display = "none";
+      };
+    }
+  });
+}
 
 setTheme();
 touchStreak();

@@ -2,12 +2,19 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>CSC1101 Study Hub · Exam-Aligned Course Guide</title>
+  <meta name="theme-color" content="#07111f" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="CSC1101 Hub" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="icon-192.png" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=9" />
+  <link rel="stylesheet" href="styles.css?v=10" />
 </head>
 <body>
   <div class="app">
@@ -45,6 +52,7 @@
         </label>
         <div class="stat-pill" id="xpPill">XP 0</div>
         <div class="stat-pill" id="streakPill">Streak 0</div>
+        <button class="stat-pill" id="installBtn" style="display:none;border-color:rgba(62,224,176,0.45);color:var(--mint)" title="Install app for offline phone use">⬇ Install</button>
         <button class="stat-pill lang-btn" id="langBtn" title="Show Egyptian Arabic explanations">عربي</button>
         <button class="icon-btn" id="themeBtn" title="Toggle theme">◐</button>
       </header>
@@ -52,11 +60,11 @@
     </div>
   </div>
   <div class="toast" id="toast"></div>
-  <script src="data-lectures.js?v=9"></script>
-  <script src="data-bank.js?v=9"></script>
-  <script src="data-practice.js?v=9"></script>
-  <script src="data-weird.js?v=9"></script>
-  <script src="data-ar.js?v=9"></script>
-  <script src="app.js?v=9"></script>
+  <script src="data-lectures.js?v=10"></script>
+  <script src="data-bank.js?v=10"></script>
+  <script src="data-practice.js?v=10"></script>
+  <script src="data-weird.js?v=10"></script>
+  <script src="data-ar.js?v=10"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>

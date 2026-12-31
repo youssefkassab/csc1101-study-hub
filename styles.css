@@ -560,3 +560,12 @@ pre {
   .hero, .grid.stats, .grid.units, .grid.two, .play-grid, .cycle { grid-template-columns: 1fr; }
   .hero h2 { font-size: 28px; }
 }
+
+@media (max-width: 600px) {
+  .topbar { padding: 10px 12px; gap: 6px; }
+  .content { padding: 14px; }
+  .lesson, .hero, .card, .quiz-card { padding: 16px; border-radius: 18px; }
+  .stat-pill { padding: 6px 9px; font-size: 12px; }
+  #streakPill { display: none; }
+  .exam-live-bar { top: 62px; padding: 10px 12px; }
+}
