@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=8" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
 <body>
   <div class="app">
@@ -21,6 +21,8 @@
       </div>
       <div class="nav-group">Study</div>
       <button class="nav-btn active" data-view="home">Home</button>
+      <button class="nav-btn" data-view="weird">Weird Words</button>
+      <button class="nav-btn" data-view="mistakes" id="mistakesNavBtn">My Mistakes <span class="nav-badge" id="mistakeBadge" style="display:none">0</span></button>
       <button class="nav-btn" data-view="assign">Assignments &amp; Project</button>
       <button class="nav-btn" data-view="learn">Chapters</button>
       <button class="nav-btn" data-view="traps">Traps &amp; Cycles</button>
@@ -50,10 +52,11 @@
     </div>
   </div>
   <div class="toast" id="toast"></div>
-  <script src="data-lectures.js?v=8"></script>
-  <script src="data-bank.js?v=8"></script>
-  <script src="data-practice.js?v=8"></script>
-  <script src="data-ar.js?v=8"></script>
-  <script src="app.js?v=8"></script>
+  <script src="data-lectures.js?v=9"></script>
+  <script src="data-bank.js?v=9"></script>
+  <script src="data-practice.js?v=9"></script>
+  <script src="data-weird.js?v=9"></script>
+  <script src="data-ar.js?v=9"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>
